@@ -71,8 +71,12 @@ Your Z-offset may not be the same as with your previous firmware.
 
 Your Automatic Bed Leveling (ABL) system may not be working well.  
   One of the most significant differences between the Creality stock firmware and the Community Firmware is the starkly different design philosophy of the ABL function.
+
   Ideally, the difference between the actual Z position at which the nozzle strikes the bed and the Z position recorded at the point when the ABL system records the "bed-striking" event should be precisely equal to the Z-Offset value, every time.  When the Community Firmware development team began this project, they found that, instead, the Z Offset value on the stock printer tended to vary significantly, from one time to the next, which compromised both print adhesion and print quality.  Since the actual design of the ABL system was not released by Creality, the developers did their best to reverse-engineer its design, to hypothesize and anticipate its vulnerabilities to error. They then designed the Community firmware to make the best possible use of Creality's actual hardware/firmware design, treating it as a "Black Box" that they could not modify.
-  To mitigate the risk that the ABL function might be compromised by Electro-Magnetic Interference (EMI) from the heaters and fans, the Community Firmware - by default - turns-off the heaters and the part cooling fan during each probing event. (The hot end cooling fan is not controlable, so that remains an unmitigated risk. To accomodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Results" button with which that behaviour can be turned off.  The Developers caution tht doing so may compromise the quality of your ABL mesh.
+
+  To mitigate the risk that the ABL function might be compromised by Electro-Magnetic Interference (EMI) from the heaters and fans, the Community Firmware - by default - turns-off the heaters and the part cooling fan during each probing event. (The hot end cooling fan is not controlable, so that remains an unmitigated risk.) 
+
+To accomodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Results" button with which that behaviour can be turned off.  The Developers caution tht doing so may compromise the quality of your ABL mesh.
 
 2. Your print bed might not be clean
 Sometimes, bad adhesion is just about cleanliness (or the lack thereof.)  A little bit of finger grease can go a long way, when heated to 50-70 degrees C.  Like oil in a frying pan, it does not stay only where you put it. Like the food in that pan, plastic will not stick to oil or grease.
@@ -108,4 +112,7 @@ You can also try `CF[version]-cr6-se-v4.5.2-mb-no-watchdog-[date].zip` firmware,
 
 ## The temperatures go up/down/up/down while bed leveling
 
-That is by design to improve bed leveling accuracy. You can turn that behaviour off by disabling "Better accuracy" in the leveling settings (not recommended).
+Yep.
+_That is by design, to improve bed leveling accuracy. (See "My prints don't stick to the bed", above.)
+
+You can turn that behaviour off by disabling "Better accuracy" in the leveling settings (not recommended).
