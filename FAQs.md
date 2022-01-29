@@ -15,7 +15,8 @@ All CF6 users on our Discord confirm to us that their system works correctly, af
 
 ## I don't want to open my printer. What happens if I install the firmware for the v4.5.3 motherboard on my v4.5.2 motherboard
 
-No smoke - or at least, not due to the firmware. However, during homing the printer won't be able to read the optical sensor on the gantry. So it won't know when to listen to the strain gauge and may drive the nozzle into the print bed. 
+No smoke - or at least, not due to the firmware. However, during homing the printer won't be able to read the optical sensor on the gantry, so it won't know when to listen to the strain gauge and may drive the nozzle into the print bed. 
+You will see a "Heaters Failed" warning, because Creality changed which pins they connect the heaters to, after 4.5.2, and Marlin notices if the temperature readings don't increase when it turns a heater on.
 
 ## Does it matter if I flash the touch screen or motherboard firmware first?
 
