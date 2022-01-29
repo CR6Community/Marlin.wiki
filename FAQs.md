@@ -20,31 +20,23 @@ No smoke - or at least, not due to the firmware. However, during homing the prin
 You will see a "Heaters Failed" warning if you try to heat the bed or nozzle, because Creality changed which pins they connect the heaters to, after 4.5.2, and Marlin notices if the temperature readings don't increase when it turns a heater on.
 
 pins_CREALITY_4.5.2.h reads:
-#define BOARD_NAME "Creality v4.5.2"
 
-#define HEATER_0_PIN                        PA1   // HEATER1
-
-#define HEATER_BED_PIN                      PA2   // HOT BED
-
-#define FAN_PIN                             PA0   // FAN
-
-#define PROBE_ACTIVATION_SWITCH_PIN         PC6   // Optoswitch to Enable Z Probe
+* #define BOARD_NAME "Creality v4.5.2"
+* #define HEATER_0_PIN                        PA1   // HEATER1
+* #define HEATER_BED_PIN                      PA2   // HOT BED
+* #define FAN_PIN                             PA0   // FAN
+* #define PROBE_ACTIVATION_SWITCH_PIN         PC6   // Optoswitch to Enable Z Probe
 
 pins_CREALITY_4.5.3.h reads:
-#define HEATER_0_PIN                        PB14  // HEATER1
 
-#define HEATER_BED_PIN                      PB13  // HOT BED
-
-#define FAN_PIN                             PB15  // FAN
-#define PROBE_ACTIVATION_SWITCH_PIN         PB2   // Optoswitch to Enable Z Probe
-
-#define J1_PIN                              PA0
-
-#define J2_PIN                              PB2
-
-#define J3_PIN                              PA15
-
-#define J4_PIN                              PB12
+* #define HEATER_0_PIN                        PB14  // HEATER1
+* #define HEATER_BED_PIN                      PB13  // HOT BED
+* #define FAN_PIN                             PB15  // FAN
+* #define PROBE_ACTIVATION_SWITCH_PIN         PB2   // Optoswitch to Enable Z Probe
+* #define J1_PIN                              PA0
+* #define J2_PIN                              PB2
+* #define J3_PIN                              PA15
+* #define J4_PIN                              PB12
 
 ## Does it matter if I flash the touch screen or motherboard firmware first?
 
