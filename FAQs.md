@@ -11,7 +11,7 @@ Some frequently asked questions. Your question will most likely be answered here
 
 ## I have a v1.1-ERA motherboard. What firmware do I flash?
 
-At least one CF6 user has confirmed to us that their system works correctly, after flashing the v4.5.3 firmware.  
+All CF6 users on our Discord confirm to us that their system works correctly, after flashing the v4.5.3 firmware.  
 
 ## I don't want to open my printer. What happens if I install the firmware for the v4.5.3 motherboard on my v4.5.2 motherboard
 
