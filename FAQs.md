@@ -27,23 +27,55 @@ Try reflashing your touch screen firmware. Read [the flashing instructions](http
 
 ## After flashing the touch screen it only shows a black display
 
-This has occurred to some users while upgrading to either official or community firmware, but it is unclear why this happens. 
+There may be more than one cause for this issue, but only one firmware-flashing-related cause has been confirmed, as of this update:
 
-Make sure you haven't accidentally shorted the PCB of the touch screen when you attempted to flash it. Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear. Turn off the printer for 5 minutes or more and try reflashing the touch screen.
+If this is the first time you have ever flashed the Community Firmware to your display, and you are trying to flash the firmware for Commuity Firmware version 6.1 or higher, then **you must follow the instructions to copy the DWIN kernel files from the folder called "CR6 kernel upgrade" into the DWIN_SET folder on the SD card, before you flash the display.** This step is NOT OPTIONAL, if you are getting a blank display after flashing.  This is because the display hardware is not able to read or display the Community Firmware controller screens, if it is not flashed with DGUS 3.5.
 
-## I have leveling issues / my prints don't stick to the bed
+IF you are sure you did copy and flash the DGUS kernel files, and the screen is still blank, then make sure you haven't accidentally shorted the PCB of the touch screen when you attempted to flash it. Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear. Turn off the printer for 5 minutes or more and try reflashing the touch screen.
 
-Your Z-offset isn't the same as with a previous firmware due to leveling accuracy improvements.  
+## I cannot find the kernel files
+Make sure that the name of the zip file you think contains the final release of version 6.1, make sure that the ame of the .zip file you are using starts with: "CF6 - Final..."  If it doesn't, then you are looking in the wrong file.  Go here [https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1](https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1), scroll to the bottom, and download the correct file.
 
-Also try cleaning your bed with hot soapy water. You may have touched it or it may just have accumulated too much filament residue.
+## I followed one of the flashing reference videos and they don't copy any kernel files...
+Be aware that the videos we posted may have been recorded before version 6.1 Final was released.  As of version 6.1, flashing the kernel files to the display is NOT OPTIONAL, even if the folks in those videos don't do it.
+
+## My prints don't stick to the bed
+There are two primary causes for this problem:
+
+1. Your printer may not be configured correctly, to keep the nozzle at the correct distance from the surface of the print bed.
+
+Your Z-offset may not be the same as with your previous firmware. 
+  There is no assurance that 0.20mm - as recommended by Creality on their stock firmware - will be correct with the Community Firmware. 
+  Use the Calibrate menu to measure the new Z Offset. The new value will be stored for you automatically.
+
+Your Automatic Bed Leveling (ABL) system may not be working well.  
+  One of the most significant differences between the Creality stock firmware and the Community Firmware is the starkly different design philosophy of the ABL function.
+  Ideally, the difference between the actual Z position at which the nozzle strikes the bed and the Z position recorded at the point when the ABL system records the "bed-striking" event should be precisely equal to the Z-Offset value, every time.  When the Community Firmware development team began this project, they found that, instead, the Z Offset value on the stock printer tended to vary significantly, from one time to the next, which compromised both print adhesion and print quality.  Since the actual design of the ABL system was not released by Creality, the developers did their best to reverse-engineer its design, to hypothesize and anticipate its vulnerabilities to error. They then designed the Community firmware to make the best possible use of Creality's actual hardware/firmware design, treating it as a "Black Box" that they could not modify.
+  To mitigate the risk that the ABL function might be compromised by Electro-Magnetic Interference (EMI) from the heaters and fans, the Community Firmware - by default - turns-off the heaters and the part cooling fan during each probing event. (The hot end cooling fan is not controlable, so that remains an unmitigated risk. To accomodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Results" button with which that behaviour can be turned off.  The Developers caution tht doing so may compromise the quality of your ABL mesh.
+
+2. Your print bed might not be clean
+Sometimes, bad adhesion is just about cleanliness (or the lack thereof.)  A little bit of finger grease can go a long way, when heated to 50-70 degrees C.  Like oil in a frying pan, it does not stay only where you put it. Like the food in that pan, plastic will not stick to oil or grease.
+Try cleaning your bed with hot soapy water. 
+If your print bed is PEI or PEX, try roughing-up the surface with 000 steel wool or 1200-grit sandpaper.
+If you are desperate, you might try an adhesion helper, like hairspray, glue stick, or one of the bespoke commercial products.
 
 ## My nozzle is driven into the bed
+If Creality's "Black Box" ABL system on that breakout board is not sensing enough of a change from the strain gauge, it can drive the head down as far as the Marlin firmware is programmed to allow (2mm in the Community Firmware) before stopping. If the printer is not able to push the nozzle that far, the motor will just keep trying to lower the head further until you power-off the machine.  This behaviour has been known to press a dimple into expensive flexible print beds...    
 
-Ensure the optical sensor is properly connected. You can verify this by running command `M119` from a serial monitor, blocking the optical sensor, and running the command again. You should see a difference in the output, regarding the `probe_en` endstop. 
+1. Verify that the ABL system can detect the nozzle striking something (or vice versa)
+To determine whether the Black Box is able to detect the nozzle striking the bed, try tapping on the nozzle with an allen key and watch the little blue LED on that break-out board.  If the LED flashes, then the system is working, move on to Check the Optical sensor.
 
-A previous release of the community firmware was (incorrectly) tolerant of this sensor being connected incorrectly. On the v4.5.3 board it should be connected to port J2.
+2. Check that the optical sensor subsystem is working
+Ensure that the metal probe attached to the gantry is pointing straight down (some have been bent during shipping).
+Ensure that the metal probe descends in between the two short arms of the optical sensor before the nozzle reqches the bed. Some users have found that their nozzle encounters the bed before that metal tab descends into the optical sensor.  There is a printable mount on repositores like Thingiverse that allows you to mount the optical sensor higher, if required. (There's your clue that you are not the first to have this problem)
+Ensure that the optical sensor is properly connected. You can verify this by running command `M119` from a serial monitor, blocking the optical sensor, and running the command again. You should see a difference in the output, regarding the `probe_en` endstop. 
 
-If your sensor is broken, [build the firmware yourself](https://damsteen.nl/blog/2021/01/08/how-to-compile-cr6community-marlin-with-vscode-platformio) with the option '#define PROBE_ACTIVATION_SWITCH` commented out.
+If the sensor is not working, and if you have one of the Kickstarter machines, those shipped with a spare optical sensor - try installing that.
+If your optical sensor is broken and you have no spare, [build the firmware yourself](https://damsteen.nl/blog/2021/01/08/how-to-compile-cr6community-marlin-with-vscode-platformio) with the option '#define PROBE_ACTIVATION_SWITCH` commented out.
+
+3. Update your firmware to version 6.1
+A previous release of the community firmware was (incorrectly) tolerant of the optical sensor being connected incorrectly. On the v4.5.3 board it should be connected to port J2.
+
 
 ## My printer reboots when printing (Creality v4.5.2 boards)
 
