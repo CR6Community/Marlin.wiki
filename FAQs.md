@@ -50,7 +50,11 @@ Try reflashing your touch screen firmware. Read [the flashing instructions](http
 
 There may be more than one cause for this issue, but only one firmware-flashing-related cause has been confirmed, as of this update:
 
-If this is the first time you have ever flashed the Community Firmware to your display, and you are trying to flash the firmware for Commuity Firmware version 6.1 or higher, then **you must follow the instructions to copy the DWIN kernel files from the folder called "CR6 kernel upgrade" into the DWIN_SET folder on the SD card, before you flash the display.** This step is NOT OPTIONAL, if you are getting a blank display after flashing.  This is because the display hardware is not able to read or display the Community Firmware controller screens, if it is not flashed with DGUS 3.5.
+**The display hardware is not able to read or display the Community Firmware controller screens, if the DWIN screen is not flashed with DGUS 3.5.**
+
+If, when flashing the screen, the top line does not report DGUS 3.5 (e,g. if it shows DGUS 4.0), you are not yet complying with these important instructions:
+
+If this is the first time you have ever flashed the Community Firmware to your display, and you are trying to flash the firmware for Commuity Firmware version 6.1 or higher, then **you must follow the instructions to copy the DWIN kernel files from the folder called "CR6 kernel upgrade" into the DWIN_SET folder on the SD card, before you flash the display.** This step is NOT OPTIONAL.
 
 IF you are sure you did copy and flash the DGUS kernel files, and the screen is still blank, then make sure you haven't accidentally shorted the PCB of the touch screen when you attempted to flash it. Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear. Turn off the printer for 5 minutes or more and try reflashing the touch screen.
 
