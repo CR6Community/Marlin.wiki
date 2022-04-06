@@ -47,7 +47,6 @@ Until you have flashed both motherboard and display to the same release, though,
 
 Try reflashing your touch screen firmware. Read [the flashing instructions](https://github.com/CR6Community/CR-6-touchscreen/blob/extui/src/README.md) *carefully*. The DWIN stock touch screen is *very* picky when it comes to SD cards. Sorry, we nor Creality can't change this.
 
-## After flashing the touch screen it only shows a black display
 
 ## After flashing the touch screen it only shows a black display
 
