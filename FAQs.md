@@ -27,7 +27,7 @@ pins_CREALITY_4.5.2.h reads:
 * #define FAN_PIN                             PA0   // FAN
 * #define PROBE_ACTIVATION_SWITCH_PIN         PC6   // Optoswitch to Enable Z Probe
 
-pins_CREALITY_4.5.3.h reads:
+pins_CREALITY_4.5.3.h reads: (same file apparently applies to the ERA board)
 
 * #define HEATER_0_PIN                        PB14  // HEATER1
 * #define HEATER_BED_PIN                      PB13  // HOT BED
@@ -40,7 +40,8 @@ pins_CREALITY_4.5.3.h reads:
 
 ## Does it matter if I flash the touch screen or motherboard firmware first?
 
-No - you can flash in either order or you can flash both at once. Though, I advise to flash the touch screen first.
+No - you can flash in either order or you can flash both at once. You can also flash both at once, if you wish.
+Until you have flashed both motherboard and display to the same release, though, the system will not work correctly.
 
 ## I'm having trouble flashing the touch screen firmware / things aren't working / I'm seeing garbled or missing text
 
@@ -48,21 +49,37 @@ Try reflashing your touch screen firmware. Read [the flashing instructions](http
 
 ## After flashing the touch screen it only shows a black display
 
-There may be more than one cause for this issue, but only one firmware-flashing-related cause has been confirmed, as of this update:
+## After flashing the touch screen it only shows a black display
 
-**The display hardware is not able to read or display the Community Firmware controller screens, if the DWIN screen is not flashed with DGUS 3.5.**
+Four possible causes of this issue have been identified by our users:
 
-If, when flashing the screen, the top line does not report DGUS 3.5 (e,g. if it shows DGUS 4.0), you are not yet complying with these important instructions:
+1. The display was not running DGUS2 v3.5, after they flashed it
+2. There was a loose socket in the display connector and a burned pin on the display PCB
+3. There was a pinched broken wire in the display harness
+4. The display was shorted to the frame, during the flashing process
 
-If this is the first time you have ever flashed the Community Firmware to your display, and you are trying to flash the firmware for Commuity Firmware version 6.1 or higher, then **you must follow the instructions to copy the DWIN kernel files from the folder called "CR-6 kernel upgrade" into the DWIN_SET folder on the SD card, before you flash the display.** This step is NOT OPTIONAL.
+**The CF6.1 display firmware only runs on DGUS2 v3.5**
+The Creality stock firmware has been running on DGUS2 v3.4.  There is also a DGUS2  v4.0, which has been seen on at least one system, though the user could not answer how that got flashed to their display.  It is possible that Creality are now shipping replacement displays and/or new printers with 4.0 preinstalled...
 
-IF you are sure you did copy and flash the DGUS kernel files, and the screen is still blank, then make sure you haven't accidentally shorted the PCB of the touch screen when you attempted to flash it. Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear. Turn off the printer for 5 minutes or more and try reflashing the touch screen.
+CF6.0 installed DGUS2 v3.5 by default, but if this is the first time you have ever flashed the Community Firmware to your display, and you are trying to flash the firmware for Commuity Firmware version 6.1 or higher, then **you must follow the instructions to copy the DWIN kernel files from the folder called "CR-6 kernel upgrade" into the DWIN_SET folder on the SD card, before you flash the display.** This step is NOT OPTIONAL, if you are getting a blank display after flashing.  The display hardware is not able to read or display the Community Firmware 6.1 controller screens, if it is not flashed with DGUS 3.5.
+
+**Possible Display connector issues** (NOTE: This failure mode can also cause a display to flicker)
+Pull-check the sockets in the display connector, to be sure they are locked in-place.
+Take a close-up picture of the display connector header pins on the display PCB and zoom in to that, looking for any evidence of charring or discolouration.  
+Try lightly sanding those pins, then reconnect & test again for display operation.
+
+**Check the display cable where it passes behind the drawer**
+This cable is sometimes trapped and pinched behind the drawer.
+
+**Display shorted to the frame**
+If you shorted the display to the frame while flashing, the blank screen _may_ be temporary.  
+Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear.  Turn off the printer for 5 minutes or more and try re-flashing the display.
 
 ## I cannot find the kernel files
 Make sure that the name of the zip file you think contains the final release of version 6.1, make sure that the name of the .zip file you are using starts with: "CF6.1 - Final..."  If it doesn't, then you are looking in the wrong file.  Go here [https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1](https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1), scroll to the bottom, and download the correct file.
 
 ## I followed one of the flashing reference videos and they don't copy any kernel files...
-Be aware that the videos we posted may have been recorded before version 6.1 Final was released.  As of version 6.1, flashing the kernel files to the display is NOT OPTIONAL, even if the folks in those videos don't do it.
+Be aware that the videos we posted may have been recorded before version 6.1 Final was released.  As of version 6.1, flashing the kernel files to the display is NOT OPTIONAL, even if the folks in those videos don't do it.  (This video tutorial series)[https://www.youtube.com/watch?v=Q6738aiEKkU&list=PLfDSKnF0RNcYDkxM5mYtyuvlTfMAMD-Nr] shows the correct way to find, copy and flash CF6.1-Final to your printer.
 
 ## My prints don't stick to the bed
 There are two primary causes for this problem:
@@ -73,16 +90,16 @@ Your Z-offset may not be the same as with your previous firmware.
   There is no assurance that 0.20mm - as recommended by Creality on their stock firmware - will be correct with the Community Firmware. 
   Use the Calibrate menu to measure the new Z Offset. The new value will be stored for you automatically.
 
-Your Automatic Bed Leveling (ABL) system may not be working well.  
+**Your Automatic Bed Leveling (ABL) system may not be working well.** 
   One of the most significant differences between the Creality stock firmware and the Community Firmware is the starkly different design philosophy of the ABL function.
 
   Ideally, the difference between the actual Z position at which the nozzle strikes the bed and the Z position recorded at the point when the ABL system records the "bed-striking" event should be precisely equal to the Z-Offset value, every time.  When the Community Firmware development team began this project, they found that, instead, the Z Offset value on the stock printer tended to vary significantly, from one time to the next, which compromised both print adhesion and print quality.  Since the actual design of the ABL system was not released by Creality, the developers did their best to reverse-engineer its design, to hypothesize and anticipate its vulnerabilities to error. They then designed the Community firmware to make the best possible use of Creality's actual hardware/firmware design, treating it as a "Black Box" that they could not modify.
 
-  To mitigate the risk that the ABL function might be compromised by Electro-Magnetic Interference (EMI) from the heaters and fans, the Community Firmware - by default - turns-off the heaters and the part cooling fan during each probing event. (The hot end cooling fan is not controlable, so that remains an unmitigated risk.) 
+  To mitigate the risk that the ABL function might be compromised by Electro-Magnetic Interference (EMI) from the heaters and fans, the Community Firmware - by default - turns-off the heaters and the part cooling fan during each probing event. (The hot end cooling fan is not controllable, so that remains an unmitigated risk.) 
 
-To accomodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Results" button with which that behaviour can be turned off.  The Developers caution tht doing so may compromise the quality of your ABL mesh.
+To accommodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Results" button with which that behaviour can be turned off.  The Developers caution that doing so may compromise the quality of your ABL mesh.
 
-2. Your print bed might not be clean
+**Your print bed might not be clean**
 Sometimes, bad adhesion is just about cleanliness (or the lack thereof.)  A little bit of finger grease can go a long way, when heated to 50-70 degrees C.  Like oil in a frying pan, it does not stay only where you put it. Like the food in that pan, plastic will not stick to oil or grease.
 Try cleaning your bed with hot soapy water. 
 If your print bed is PEI or PEX, try roughing-up the surface with 000 steel wool or 1200-grit sandpaper.
@@ -103,7 +120,7 @@ If the sensor is not working, and if you have one of the Kickstarter machines, t
 If your optical sensor is broken and you have no spare, [build the firmware yourself](https://damsteen.nl/blog/2021/01/08/how-to-compile-cr6community-marlin-with-vscode-platformio) with the option '#define PROBE_ACTIVATION_SWITCH` commented out.
 
 3. Update your firmware to version 6.1
-A previous release of the community firmware was (incorrectly) tolerant of the optical sensor being connected incorrectly. On the v4.5.3 board it should be connected to port J2.
+A previous release of the community firmware was (incorrectly) tolerant of the optical sensor being connected incorrectly. On the v4.5.3 board it should be connected to port J2. On the 1.1 ERA board, it should be connected to J705.
 
 
 ## My printer reboots when printing (Creality v4.5.2 boards)
