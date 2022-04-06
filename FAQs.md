@@ -100,6 +100,7 @@ Your Z-offset may not be the same as with your previous firmware.
 To accommodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Results" button with which that behaviour can be turned off.  The Developers caution that doing so may compromise the quality of your ABL mesh.
 
 2. **Your print bed might not be clean**
+
 Sometimes, bad adhesion is just about cleanliness (or the lack thereof.)  A little bit of finger grease can go a long way, when heated to 50-70 degrees C.  Like oil in a frying pan, it does not stay only where you put it. Like the food in that pan, plastic will not stick to oil or grease.
 Try cleaning your bed with hot soapy water. 
 If your print bed is PEI or PEX, try roughing-up the surface with 000 steel wool or 1200-grit sandpaper.
