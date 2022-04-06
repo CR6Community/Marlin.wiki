@@ -11,7 +11,7 @@ Some frequently asked questions. Your question will most likely be answered here
 
 ## I have a v1.1-ERA motherboard. What firmware do I flash?
 
-All CF6 users on our Discord confirm to us that their system works correctly, after flashing the v4.5.3 firmware.  
+All CF6 users on our Discord confirm to us that their ERA-based system works correctly, after flashing the v4.5.3 firmware.  You do, however, need to ensure that the optical sensor is plugged into J705 on the ERA board.  Creality firmware seems tolerant of that sensor being connected to the socket J706, but the Community Firmware is not.  
 
 ## I don't want to open my printer. What happens if I install the firmware for the v4.5.3 motherboard on my v4.5.2 motherboard
 
