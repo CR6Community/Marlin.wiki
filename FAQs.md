@@ -79,7 +79,7 @@ Because the DWIN touch screen uses SRAM, it takes a while for the error conditio
 Make sure that the name of the zip file you think contains the final release of version 6.1, make sure that the name of the .zip file you are using starts with: "CF6.1 - Final..."  If it doesn't, then you are looking in the wrong file.  Go here [https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1](https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1), scroll to the bottom, and download the correct file.
 
 ## I followed one of the flashing reference videos and they don't copy any kernel files...
-Be aware that the videos we posted may have been recorded before version 6.1 Final was released.  As of version 6.1, flashing the kernel files to the display is NOT OPTIONAL, even if the folks in those videos don't do it.  (This video tutorial series)[https://www.youtube.com/watch?v=Q6738aiEKkU&list=PLfDSKnF0RNcYDkxM5mYtyuvlTfMAMD-Nr] shows the correct way to find, copy and flash CF6.1-Final to your printer.
+Be aware that the videos we posted may have been recorded before version 6.1 Final was released.  As of version 6.1, flashing the kernel files to the display is NOT OPTIONAL, even if the folks in those videos don't do it.  [This video tutorial series](https://www.youtube.com/watch?v=Q6738aiEKkU&list=PLfDSKnF0RNcYDkxM5mYtyuvlTfMAMD-Nr) shows the correct way to find, copy and flash CF6.1-Final to your printer.
 
 ## My prints don't stick to the bed
 There are two primary causes for this problem:
