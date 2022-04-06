@@ -54,12 +54,12 @@ There may be more than one cause for this issue, but only one firmware-flashing-
 
 If, when flashing the screen, the top line does not report DGUS 3.5 (e,g. if it shows DGUS 4.0), you are not yet complying with these important instructions:
 
-If this is the first time you have ever flashed the Community Firmware to your display, and you are trying to flash the firmware for Commuity Firmware version 6.1 or higher, then **you must follow the instructions to copy the DWIN kernel files from the folder called "CR6 kernel upgrade" into the DWIN_SET folder on the SD card, before you flash the display.** This step is NOT OPTIONAL.
+If this is the first time you have ever flashed the Community Firmware to your display, and you are trying to flash the firmware for Commuity Firmware version 6.1 or higher, then **you must follow the instructions to copy the DWIN kernel files from the folder called "CR-6 kernel upgrade" into the DWIN_SET folder on the SD card, before you flash the display.** This step is NOT OPTIONAL.
 
 IF you are sure you did copy and flash the DGUS kernel files, and the screen is still blank, then make sure you haven't accidentally shorted the PCB of the touch screen when you attempted to flash it. Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear. Turn off the printer for 5 minutes or more and try reflashing the touch screen.
 
 ## I cannot find the kernel files
-Make sure that the name of the zip file you think contains the final release of version 6.1, make sure that the ame of the .zip file you are using starts with: "CF6 - Final..."  If it doesn't, then you are looking in the wrong file.  Go here [https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1](https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1), scroll to the bottom, and download the correct file.
+Make sure that the name of the zip file you think contains the final release of version 6.1, make sure that the name of the .zip file you are using starts with: "CF6.1 - Final..."  If it doesn't, then you are looking in the wrong file.  Go here [https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1](https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1), scroll to the bottom, and download the correct file.
 
 ## I followed one of the flashing reference videos and they don't copy any kernel files...
 Be aware that the videos we posted may have been recorded before version 6.1 Final was released.  As of version 6.1, flashing the kernel files to the display is NOT OPTIONAL, even if the folks in those videos don't do it.
