@@ -9,7 +9,7 @@ _That is by design, to improve bed leveling accuracy. It impacts all probing act
 
 You can turn that behaviour off by disabling "Better Accuracy" in the Leveling Settings menu (not recommended).
 
-## How do I know if I have a Creality v4.5.2 or v4.5.3 (or ERA1.1) motherboard?
+## How do I know if I have a Creality v4.5.2 or v4.5.3 or ERA1.1 motherboard?
 
 - You can open your printer - the motherboard version found in the area between the stepper motor connectors and the connectors of the flat cables [as shown here](https://www.reddit.com/r/CR6/comments/k97r5d/creality_cr6_se_new_motherboard_v453/)
 - IF you know that the motherboard in your printer was never replaced, then these guidelines may help you make a reasonable guess:
