@@ -58,19 +58,23 @@ Four possible causes of this issue have been identified by our users:
 4. The display was shorted to the frame, during the flashing process
 
 **The CF6.1 display firmware only runs on DGUS2 v3.5**
+
 The Creality stock firmware has been running on DGUS2 v3.4.  There is also a DGUS2  v4.0, which has been seen on at least one system, though the user could not answer how that got flashed to their display.  It is possible that Creality are now shipping replacement displays and/or new printers with 4.0 preinstalled...
 
 CF6.0 installed DGUS2 v3.5 by default, but if this is the first time you have ever flashed the Community Firmware to your display, and you are trying to flash the firmware for Commuity Firmware version 6.1 or higher, then **you must follow the instructions to copy the DWIN kernel files from the folder called "CR-6 kernel upgrade" into the DWIN_SET folder on the SD card, before you flash the display.** This step is NOT OPTIONAL, if you are getting a blank display after flashing.  The display hardware is not able to read or display the Community Firmware 6.1 controller screens, if it is not flashed with DGUS 3.5.
 
-**Possible Display connector issues** (NOTE: This failure mode can also cause a display to flicker)
+**There may be Display connector issues** (NOTE: This failure mode can also cause a display to flicker)
+
 Pull-check the sockets in the display connector, to be sure they are locked in-place.
 Take a close-up picture of the display connector header pins on the display PCB and zoom in to that, looking for any evidence of charring or discolouration.  
 Try lightly sanding those pins, then reconnect & test again for display operation.
 
 **Check the display cable where it passes behind the drawer**
+
 This cable is sometimes trapped and pinched behind the drawer.
 
 **Display shorted to the frame**
+
 If you shorted the display to the frame while flashing, the blank screen _may_ be temporary.  
 Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear.  Turn off the printer for 5 minutes or more and try re-flashing the display.
 
