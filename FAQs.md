@@ -2,6 +2,13 @@
 
 Some frequently asked questions. Your question will most likely be answered here!
 
+## The temperatures go up/down/up/down while bed leveling
+
+Yep.
+_That is by design, to improve bed leveling accuracy. (See "My prints don't stick to the bed", above.)
+
+You can turn that behaviour off by disabling "Better accuracy" in the leveling settings (not recommended).
+
 ## How do I know if I have a Creality v4.5.2 or v4.5.3 motherboard?
 
 - You can open your printer - the motherboard version found in the area between the stepper motor connectors and the connectors of the flat cables [as shown here](https://www.reddit.com/r/CR6/comments/k97r5d/creality_cr6_se_new_motherboard_v453/)
@@ -151,10 +158,3 @@ Make sure your SD card isn't corrupt. Also some v4.5.2 boards do not like some t
 A small number of v4.5.2 boards also get overloaded by the more features that are enabled by the firmware. For most boards it isn't an issue, but some particular v4.5.2 boards are unstable. Nothing you can do, stock firmware for you only - or upgrade to a v4.5.3 or [a BigTreeTech SKR CR6 board](https://damsteen.nl/blog/2021/01/24/bigtreetrech-skr-cr6-review).
 
 You can also try `CF[version]-cr6-se-v4.5.2-mb-no-watchdog-[date].zip` firmware, but be aware: if the firmware would freeze then there is nothing that prevents the printer from overheating. Use with caution!
-
-## The temperatures go up/down/up/down while bed leveling
-
-Yep.
-_That is by design, to improve bed leveling accuracy. (See "My prints don't stick to the bed", above.)
-
-You can turn that behaviour off by disabling "Better accuracy" in the leveling settings (not recommended).
