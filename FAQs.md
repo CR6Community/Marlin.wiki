@@ -5,9 +5,9 @@ Some frequently asked questions. Your question will most likely be answered here
 ## The temperatures go up/down/up/down while bed leveling
 
 Yep.
-_That is by design, to improve bed leveling accuracy. (See "My prints don't stick to the bed", above.)
+_That is by design, to improve bed leveling accuracy. It impacts all probing activity.
 
-You can turn that behaviour off by disabling "Better accuracy" in the leveling settings (not recommended).
+You can turn that behaviour off by disabling "Better Accuracy" in the Leveling Settings menu (not recommended).
 
 ## How do I know if I have a Creality v4.5.2 or v4.5.3 (or ERA1.1) motherboard?
 
