@@ -9,12 +9,12 @@ _That is by design, to improve bed leveling accuracy. (See "My prints don't stic
 
 You can turn that behaviour off by disabling "Better accuracy" in the leveling settings (not recommended).
 
-## How do I know if I have a Creality v4.5.2 or v4.5.3 motherboard?
+## How do I know if I have a Creality v4.5.2 or v4.5.3 (or ERA1.1) motherboard?
 
 - You can open your printer - the motherboard version found in the area between the stepper motor connectors and the connectors of the flat cables [as shown here](https://www.reddit.com/r/CR6/comments/k97r5d/creality_cr6_se_new_motherboard_v453/)
 - If you have a CR-6 with a serial number before December 2020 (P202J*[month]*K[number]) you will have a v4.5.2 motherboard
 - If your stock firmware was v1.0.3.7 or v1.0.2 you have a v4.5.2 motherboard
-- If your stock firmware was v1.4.x you have a v4.5.3 motherboard
+- If your stock firmware was v1.4.x or higher you have a v4.5.3 or 1.1 ERA motherboard
 
 ## I have a v1.1-ERA motherboard. What firmware do I flash?
 
