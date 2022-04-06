@@ -81,25 +81,42 @@ Make sure that the name of the zip file you think contains the final release of 
 ## I followed one of the flashing reference videos and they don't copy any kernel files...
 Be aware that the videos we posted may have been recorded before version 6.1 Final was released.  As of version 6.1, flashing the kernel files to the display is NOT OPTIONAL, even if the folks in those videos don't do it.  [This video tutorial series](https://www.youtube.com/watch?v=Q6738aiEKkU&list=PLfDSKnF0RNcYDkxM5mYtyuvlTfMAMD-Nr) shows the correct way to find, copy and flash CF6.1-Final to your printer.
 
-## My prints don't stick to the bed
+### I have leveling issues / my prints don't stick to the bed
 There are two primary causes for this problem:
 
 1. Your printer may not be configured correctly, to keep the nozzle at the correct distance from the surface of the print bed.
+2. Your print bed might not be clean
 
-Your Z-offset may not be the same as with your previous firmware. 
+#### I think I have leveling issues
+**Your Z-Offset may be wrong**
+
+The Z-offset measured by CF6.1 may not be the same as with your previous firmware. 
   There is no assurance that 0.20mm - as recommended by Creality on their stock firmware - will be correct with the Community Firmware. 
   Use the Calibrate menu to measure the new Z Offset. The new value will be stored for you automatically.
 
-**Your Automatic Bed Leveling (ABL) system may not be working well.** 
+Your Automatic Bed Leveling (ABL) system may not be working well.  
+
   One of the most significant differences between the Creality stock firmware and the Community Firmware is the starkly different design philosophy of the ABL function.
+- The Creality firmware performs ABL with a series of rapid hard "knocks" to the bed. 
+- The Community Firmware performs ABL with a series of slow soft taps, and with the Heaters cycled Off/On at each touch, to reduce electrical noise. (A behaviour you can switch off by deactivating the "Better Accuracy" switch at the top of the Calibrate->Leveling->Leveling Settings screen)
 
-  Ideally, the difference between the actual Z position at which the nozzle strikes the bed and the Z position recorded at the point when the ABL system records the "bed-striking" event should be precisely equal to the Z-Offset value, every time.  When the Community Firmware development team began this project, they found that, instead, the Z Offset value on the stock printer tended to vary significantly, from one time to the next, which compromised both print adhesion and print quality.  Since the actual design of the ABL system was not released by Creality, the developers did their best to reverse-engineer its design, to hypothesize and anticipate its vulnerabilities to error. They then designed the Community firmware to make the best possible use of Creality's actual hardware/firmware design, treating it as a "Black Box" that they could not modify.
+  Ideally, the difference between the actual Z position at which the nozzle strikes the bed and the Z position recorded at the point when the ABL system records the "bed-striking" event should be precisely equal to the Z-Offset value, every time.  When the Community Firmware development team began this project, they found that, instead, the Z Offset value on the stock printer tended to vary significantly, from one time to the next, which compromised both print adhesion and print quality.  The actual design of the ABL system has not been released by Creality. The CF6.1 developers have instead done their best to reverse-engineer its design and to hypothesize and anticipate its vulnerabilities to error. They then designed the Community firmware to make the best possible use of Creality's actual hardware/firmware design, treating it as a "Black Box" that they could not modify.  The CF6.1 developer's design decisions may be impacting your printer's performance.  Review each of these carefully, to see whether you might be having one of these known issues:
 
-  To mitigate the risk that the ABL function might be compromised by Electro-Magnetic Interference (EMI) from the heaters and fans, the Community Firmware - by default - turns-off the heaters and the part cooling fan during each probing event. (The hot end cooling fan is not controllable, so that remains an unmitigated risk.) 
+**Better (Probing) Accuracy**
+  To mitigate the risk that the ABL function might be compromised by Electro-Magnetic Interference (EMI) from the heaters and fans, the Community Firmware - by default - turns-off the heaters and the part cooling fan during each probing event. (The hot end cooling fan is not controllable, so that remains an unmitigated risk.)  
 
-To accommodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Results" button with which that behaviour can be turned off.  The Developers caution that doing so may compromise the quality of your ABL mesh.
+ To accommodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Accuracy" button with which that behaviour can be turned off.   (Note: this setting impacts all probing activity  i.e. both Homing and ABL)
+The Developers caution that doing so may compromise the quality of your ABL mesh.
 
-2. **Your print bed might not be clean**
+**The Probe Activation Force may be wrong**
+The probe activation force may be too high, or there may be an unintended static force stressing the gauge.  
+Our users often report that Creality deliver their CR6 printers with high probe activation forces (often 500-1000g or more), while CF6.1 users often find they need to reduce that activation force to ~150g to stop the probe from pushing the bed down at each probe point.  [This developer's blog entry](https://damsteen.nl/blog/2021/04/19/on-strain-gauge-leveling) explains why and how to tune the probe activation force to work better with CF6.1. (Note: this adjustment impacts all probing activity  i.e. both Homing and ABL)
+
+These lighter activation forces can also make CR6 printers running the CF6.1 firmware more vulnerable to slight stress biases applied to the gauge sensor, through seemingly innocent practices like tie-wrapping the nozzle wire harnesses, or tying the Bowden tube to the wire harness.  Ideally, the measured Z-Offset value should still be  0.20mm, +/- 0.2mm.  If your Z Offset is varying significantly between measurements, then something about your system's physical configuration is putting a variable stress on the gauge, which may not have been noticeable on the Creality stock configuration of firmware and activation force.
+
+If the measured ABL mesh values and/or the measured Z=0 (Home) value are higher than actual, the printer will try to print the first layer too high above the bed, resulting in poor adhesion and poor line separation, as if the Z-Offset was too high.  (It can also cause an incorrect Z-Offset measurement, which will have the opposite effect on the print. (i.e. Measured Z-Offset too high->prints too close to the bed.  ABL measurements too high->prints too far away from the bed.))  If probe measurements are lower than actual (e.g. if the probe is deflecting the bed downward before sensing the bed) then the printer will try to print too close to the bed, possibly even trying to gouge a track in the bed.  This effect is typically seen around the edges of the bed, since the center of the bed sits on the carriage and tends to resist deflection (as long as the eccentric nuts are correctly tightened.)
+
+#### My prints don't stick to the bed
 
 Sometimes, bad adhesion is just about cleanliness (or the lack thereof.)  A little bit of finger grease can go a long way, when heated to 50-70 degrees C.  Like oil in a frying pan, it does not stay only where you put it. Like the food in that pan, plastic will not stick to oil or grease.
 Try cleaning your bed with hot soapy water. 
