@@ -16,6 +16,9 @@ You can turn that behaviour off by disabling "Better Accuracy" in the Leveling S
    - If you have a CR-6 with a serial number before December 2020 (P202J*[month]*K[number]) you will have a v4.5.2 motherboard
    - If your stock firmware was v1.0.3.7 or v1.0.2 you have a v4.5.2 motherboard
    - If your stock firmware was v1.4.x or higher, you have a v4.5.3 or 1.1 ERA motherboard
+![4 5 2 mainboard_annotated](https://user-images.githubusercontent.com/36551518/162257740-e127402d-8512-4769-b223-45379f0c8396.png)
+![4 5 3 mainboard_annotated](https://user-images.githubusercontent.com/36551518/162257804-8ad60c80-5942-4d10-9fb0-1f1588cabb02.png)
+![era1 1 0 3_Layout](https://user-images.githubusercontent.com/36551518/162257841-291bebdd-3c82-4b52-ae63-d763b0e63adf.jpg)
 
 ## I have a v1.1-ERA motherboard. What firmware do I flash?
 
