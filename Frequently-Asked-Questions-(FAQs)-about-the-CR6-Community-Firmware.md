@@ -2,9 +2,9 @@
 ## The temperatures go up/down/up/down while bed leveling
 
 Yep.
-_That is by design, to improve bed leveling accuracy. It impacts all probing activity.
+That is by design, to improve bed leveling accuracy. It impacts all probing activity.
 
-You can turn that behaviour off by disabling "Better Accuracy" in the Leveling Settings menu (not recommended).
+You can turn that behaviour off by deactivating the "Better Accuracy" switch at the top of the Calibrate->Leveling->Leveling Settings screen (not recommended).
 
 ## How do I know if I have a Creality v4.5.2 or v4.5.3 or ERA1.1 motherboard?
 
