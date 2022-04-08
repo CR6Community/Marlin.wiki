@@ -1,0 +1,6 @@
+Welcome to the Marlin wiki!
+
+This is a "landing page" for links to these knowledge repositories:
+
+1. [Frequently Asked Questions (FAQs) about the CR6 Community Firmware](https://github.com/CR6Community/Marlin/wiki/FAQs)
+2. [Creality CR-6 Community Knowledge Base](https://github.com/CR6Community/cr6community.github.io)
