@@ -1,5 +1,6 @@
 
 ## The temperatures go up/down/up/down while bed leveling
+![image](https://user-images.githubusercontent.com/36551518/162470386-fdb3c774-3bdc-4472-a652-4721bf7a669e.png)
 
 Yep.
 That is by design, to improve bed leveling accuracy. It impacts all probing activity.
