@@ -1,4 +1,4 @@
-Welcome to the Marlin wiki!
+Welcome to the CR6 Community Firmware project Wiki!
 
 This is a "landing page" for links to these knowledge repositories:
 
