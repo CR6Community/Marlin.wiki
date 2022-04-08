@@ -77,25 +77,25 @@ Four possible causes of this issue have been identified by our users:
 3. There was a pinched broken wire in the display harness
 4. The display was shorted to the frame, during the flashing process
 
-**The CF6.1 display firmware only runs on DGUS2 v3.5**
+### The CF6.1 display firmware only runs on DGUS2 v3.5
 
 The Creality stock firmware has been running on DGUS2 v3.4.  There is also a DGUS2  v4.0, which has been seen on at least one system, though the user could not answer how that got flashed to their display.  It is possible that Creality are now shipping replacement displays and/or new printers with 4.0 preinstalled...
 
 CF6.0 installed DGUS2 v3.5 by default, but if this is the first time you have ever flashed the Community Firmware to your display, and you are trying to flash the firmware for Commuity Firmware version 6.1 or higher, then **you must follow the instructions to copy the DWIN kernel files from the folder called "CR-6 kernel upgrade" into the DWIN_SET folder on the SD card, before you flash the display.** This step is NOT OPTIONAL, if you are getting a blank display after flashing.  The display hardware is not able to read or display the Community Firmware 6.1 controller screens, if it is not flashed with DGUS 3.5.
 
-**There may be Display connector issues** (NOTE: This failure mode can also cause a display to flicker)
+### There may be Display connector issues (NOTE: This failure mode can also cause a display to flicker)
 
 Pull-check the sockets in the display connector, to be sure they are locked in-place.
 Take a close-up picture of the display connector header pins on the display PCB and zoom in to that, looking for any evidence of charring or discolouration.  
 Try lightly sanding those pins, then reconnect & test again for display operation.
 
-**Check the display cable where it passes behind the drawer**
+### Check the display cable where it passes behind the drawer
 
 ![image](https://user-images.githubusercontent.com/36551518/162474053-7a3f53ea-7d15-4acb-bea0-1bd0d99dc04f.png)
 
 This cable is sometimes trapped and pinched behind the drawer.
 
-**Display shorted to the frame**
+### Display shorted to the frame
 
 If you shorted the display to the frame while flashing, the blank screen _may_ be temporary.  
 Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear.  Turn off the printer for 5 minutes or more and try re-flashing the display.
@@ -111,14 +111,14 @@ Make sure that the name of the zip file you think contains the final release of 
 ## I followed one of the flashing reference videos and they don't copy any kernel upgrade files...
 Be aware that the videos we posted may have been recorded before version 6.1 Final was released.  As of version 6.1, flashing the kernel files to the display is NOT OPTIONAL, even if the folks in those videos don't do it.  [This video tutorial series](https://www.youtube.com/watch?v=Q6738aiEKkU&list=PLfDSKnF0RNcYDkxM5mYtyuvlTfMAMD-Nr) shows the correct way to find, copy and flash CF6.1-Final to your printer.
 
-### I have leveling issues / my prints don't stick to the bed
+## I have leveling issues / my prints don't stick to the bed
 There are two primary causes for this problem:
 
 1. Your printer may not be configured correctly, to keep the nozzle at the correct distance from the surface of the print bed.
 2. Your print bed might not be clean
 
-#### I think I have leveling issues
-**Your Z-Offset may be wrong**
+### I think I have leveling issues
+#### Your Z-Offset may be wrong
 
 The Z-offset measured by CF6.1 may not be the same as with your previous firmware. 
   There is no assurance that 0.20mm - as recommended by Creality on their stock firmware - will be correct with the Community Firmware. 
@@ -148,11 +148,14 @@ These lighter activation forces can also make CR6 printers running the CF6.1 fir
 
 If the measured ABL mesh values and/or the measured Z=0 (Home) value are higher than actual, the printer will try to print the first layer too high above the bed, resulting in poor adhesion and poor line separation, as if the Z-Offset was too high.  (It can also cause an incorrect Z-Offset measurement, which will have the opposite effect on the print. (i.e. Measured Z-Offset too high->prints too close to the bed.  ABL measurements too high->prints too far away from the bed.))  If probe measurements are lower than actual (e.g. if the probe is deflecting the bed downward before sensing the bed) then the printer will try to print too close to the bed, possibly even trying to gouge a track in the bed.  This effect is typically seen around the edges of the bed, since the center of the bed sits on the carriage and tends to resist deflection (as long as the eccentric nuts are correctly tightened.)
 
-#### My prints don't stick to the bed
+### My prints still don't stick to the bed
 
 Sometimes, bad adhesion is just about cleanliness (or the lack thereof.)  A little bit of finger grease can go a long way, when heated to 50-70 degC.  Like oil in a frying pan, it does not stay only where you put it. Like the food in that pan, plastic will not stick to oil or grease.
+
 Try cleaning your bed with hot water and dish soap. 
+
 If your print bed is PEI or PEX, try roughing-up the surface with 000 steel wool or 1200-grit sandpaper.
+
 If you are desperate, you might try an adhesion helper, like hairspray, glue stick, or one of the bespoke commercial products.
 
 ## My nozzle is driven into the bed
