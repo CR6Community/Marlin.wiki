@@ -19,7 +19,8 @@ You can turn that behaviour off by deactivating the "Better Accuracy" switch at 
 ![era1 1 0 3_Layout](https://user-images.githubusercontent.com/36551518/162259301-2d5b5bdf-805c-48fa-a4d7-64a25cd79884.jpg)
 
 ## I have a v1.1-ERA motherboard. What firmware do I flash?
-![image](https://user-images.githubusercontent.com/36551518/162472692-0c9378cd-198e-418b-b204-6e30db5cc55f.png)
+
+![image](https://user-images.githubusercontent.com/36551518/162474960-f50e6ec7-eb5a-4c7e-ae5b-f2b510c71799.png)
 
 All CF6 users on our Discord confirm to us that their ERA-based system works correctly, after flashing the v4.5.3 firmware.  You do, however, need to ensure that the optical sensor is plugged into J705 on the ERA board.  Creality firmware seems tolerant of that sensor being connected to the socket J706, but the Community Firmware is not.  
 
@@ -80,7 +81,8 @@ Take a close-up picture of the display connector header pins on the display PCB 
 Try lightly sanding those pins, then reconnect & test again for display operation.
 
 **Check the display cable where it passes behind the drawer**
-![image](https://user-images.githubusercontent.com/36551518/162473676-b326f69e-178e-4e93-bd96-77186ef24e3b.png)
+
+![image](https://user-images.githubusercontent.com/36551518/162474053-7a3f53ea-7d15-4acb-bea0-1bd0d99dc04f.png)
 
 This cable is sometimes trapped and pinched behind the drawer.
 
@@ -159,7 +161,7 @@ If the sensor is not working, and if you have one of the Kickstarter machines, t
 
 If your optical sensor is broken and you have no spare, you can [build the firmware yourself](https://damsteen.nl/blog/2021/01/08/how-to-compile-cr6community-marlin-with-vscode-platformio) with the option '#define PROBE_ACTIVATION_SWITCH` commented out.
 
-3. Update your firmware to version 6.1
+3. Update your firmware to version 6.1-Final
 
 A previous release of the community firmware was (incorrectly) tolerant of the optical sensor being connected incorrectly. 
 * On the 4.5.2 board, it should be connected to J1.
@@ -169,8 +171,8 @@ A previous release of the community firmware was (incorrectly) tolerant of the o
 
 ## My printer reboots when printing (Creality v4.5.2 boards)
 
-Make sure your SD card isn't corrupt. Also some v4.5.2 boards do not "like" some types of SD cards.
+Make sure your SD card isn't corrupt. Also some v4.5.2 boards do not "like" some types/brands of SD cards.
 
-A small number of v4.5.2 boards also get overloaded by the more features that are enabled by the firmware. For most boards it isn't an issue, but some particular v4.5.2 boards are unstable. Nothing you can do, stock firmware for you only - or upgrade to a CR-ERA v1.1.0.3 or [a BigTreeTech SKR CR6 board](https://damsteen.nl/blog/2021/01/24/bigtreetrech-skr-cr6-review).
+A small number of v4.5.2 boards also get overloaded by the more features that are enabled by the firmware. For most boards it isn't an issue, but some particular v4.5.2 boards are unstable. Nothing you can do, stock firmware only, for you - or upgrade to a CR-ERA v1.1.0.3 or, if you can still find one, [a BigTreeTech SKR CR6 board](https://damsteen.nl/blog/2021/01/24/bigtreetrech-skr-cr6-review).
 
-You can also try `CF[version]-cr6-se-v4.5.2-mb-no-watchdog-[date].zip` firmware, but be aware: if the firmware would freeze then there is nothing that prevents the printer from overheating. Use with caution!
+You can also try `CF[version]-cr6-se-v4.5.2-mb-no-watchdog-[date].zip` firmware, but be aware: if the firmware does freeze then there is nothing that prevents the printer from overheating, with the watchdog timer function disabled. Use with caution!
