@@ -1,1 +1,0 @@
-Supplementary notes for users of the Community Firmware. (Moved here from the Release Notes, to make those more readable)
