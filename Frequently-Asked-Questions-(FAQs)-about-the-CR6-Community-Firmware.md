@@ -132,14 +132,14 @@ Your Automatic Bed Leveling (ABL) system may not be working well.
 
   Ideally, the difference between the actual Z position at which the nozzle strikes the bed and the Z position recorded at the point when the ABL system records the "bed-striking" event should be precisely equal to the Z-Offset value, every time.  When the Community Firmware development team began this project, they found that, instead, the Z Offset value on the stock printer tended to vary significantly, from one time to the next, which compromised both print adhesion and print quality.  The actual design of the ABL system has not been released by Creality. The CF6.1 developers have instead done their best to reverse-engineer its design and to hypothesize and anticipate its vulnerabilities to error. They then designed the Community firmware to make the best possible use of Creality's actual hardware/firmware design, treating it as a "Black Box" that they could not modify.  The CF6.1 developer's design decisions may be impacting your printer's performance.  Review each of these carefully, to see whether you might be having one of these known issues:
 
-**Better (Probing) Accuracy**
+#### You may have deactivated "Better (Probing) Accuracy"
 
   To mitigate the risk that the ABL function might be compromised by Electro-Magnetic Interference (EMI) from the heaters and fans, the Community Firmware - by default - turns-off the heaters and the part cooling fan during each probing event. (The hot end cooling fan is not controllable, so that remains an unmitigated risk.)  
 
  To accommodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Accuracy" button.  (Note: this setting impacts all probing activity  i.e. both Homing and ABL)
 This behaviour can be switched off by deactivating the "Better Accuracy" switch at the top of the Calibrate->Leveling->Leveling Settings screen. The Developers caution that doing so may compromise the quality of your ABL mesh.
 
-**The Probe Activation Force may be wrong**
+#### The Probe Activation Force may be too high
 
 The probe activation force may be too high, or there may be an unintended static force stressing the gauge.  
 Our users often report that Creality deliver their CR6 printers with high probe activation forces (often 500-1000g or more), while CF6.1 users often find they need to reduce that activation force to ~150g to stop the probe from pushing the bed down at each probe point.  [This developer's blog entry](https://damsteen.nl/blog/2021/04/19/on-strain-gauge-leveling) explains why and how to tune the probe activation force to work better with CF6.1. (Note: this adjustment impacts all probing activity  i.e. both Homing and ABL)
