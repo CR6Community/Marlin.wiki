@@ -92,6 +92,9 @@ If you shorted the display to the frame while flashing, the blank screen _may_ b
 Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear.  Turn off the printer for 5 minutes or more and try re-flashing the display.
 
 ## I cannot find the kernel upgrade files
+
+![image](https://user-images.githubusercontent.com/36551518/162477264-1bab4256-917f-46b8-ad6e-857cfe92c47b.png)
+
 ![image](https://user-images.githubusercontent.com/36551518/162472235-4d4bab85-ba4b-43b8-9def-0c7a00c0dc10.png)
 
 Make sure that the name of the zip file you think contains the final release of version 6.1, make sure that the name of the .zip file you are using starts with: "CF6.1 - Final..."  If it doesn't, then you are looking in the wrong file.  Go here [https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1](https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1), scroll to the bottom, and download the correct file.
