@@ -19,6 +19,7 @@ You can turn that behaviour off by deactivating the "Better Accuracy" switch at 
 ![era1 1 0 3_Layout](https://user-images.githubusercontent.com/36551518/162259301-2d5b5bdf-805c-48fa-a4d7-64a25cd79884.jpg)
 
 ## I have a v1.1-ERA motherboard. What firmware do I flash?
+![image](https://user-images.githubusercontent.com/36551518/162470922-3dbbfc5f-8ee9-42af-b9e4-d9ca902a8714.png)
 
 All CF6 users on our Discord confirm to us that their ERA-based system works correctly, after flashing the v4.5.3 firmware.  You do, however, need to ensure that the optical sensor is plugged into J705 on the ERA board.  Creality firmware seems tolerant of that sensor being connected to the socket J706, but the Community Firmware is not.  
 
