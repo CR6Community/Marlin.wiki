@@ -1,6 +1,3 @@
-<h1 id="faq"> Frequently Asked Questions (FAQs) About Using the Community Firmware</h1>
-
-Some frequently asked questions. Your question will most likely be answered here!
 
 ## The temperatures go up/down/up/down while bed leveling
 
