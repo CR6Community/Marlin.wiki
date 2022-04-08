@@ -13,7 +13,7 @@ You can turn that behaviour off by deactivating the "Better Accuracy" switch at 
 
 ## How do I know if I have a Creality v4.5.2 or v4.5.3 or ERA1.1 motherboard?
 
-- You can open your printer - the motherboard version found on the face of the board, as highlighted in the pictures below.
+- You can open your printer - the motherboard version is printed on the face of the board, as highlighted in the pictures below.
 - IF you know that the motherboard in your printer was never replaced, then these guidelines may help you make a reasonable guess:
    - If you have a CR-6 with a serial number before December 2020 (P202J*[month]*K[number]) you will have a v4.5.2 motherboard
    - If your stock firmware was v1.0.3.7 or v1.0.2 you have a v4.5.2 motherboard
@@ -186,7 +186,7 @@ This behaviour can be switched off by deactivating the "Better Accuracy" switch 
 _(Picture credits - @Sebazzz)_
 
 The probe activation force may be too high, or there may be an unintended static force stressing the gauge.  
-Our users often report that Creality deliver their CR6 printers with high probe activation forces (often 500-1000g or more), while CF6.1 users often find they need to reduce that activation force to ~150g to stop the probe from pushing the bed down at each probe point.  [This blog by Community Firmware Developer @Sebazzz entry](https://damsteen.nl/blog/2021/04/19/on-strain-gauge-leveling) explains why and how to tune the probe activation force to work better with CF6.1. (Note: this adjustment impacts all probing activity  i.e. both Homing and ABL)
+Our users often report that Creality deliver their CR6 printers with high probe activation forces (often 500-1000g or more), while CF6.1 users often find they need to reduce that activation force to ~150g to stop the probe from pushing the bed down at each probe point.  [This blog by Community Firmware Developer @Sebazzz](https://damsteen.nl/blog/2021/04/19/on-strain-gauge-leveling) explains why and how to tune the probe activation force to work better with CF6.1. (Note: this adjustment impacts all probing activity  i.e. both Homing and ABL)
 
 These lighter activation forces can also make CR6 printers running the CF6.1 firmware more vulnerable to slight stress biases applied to the gauge sensor, through seemingly innocent practices like tie-wrapping the nozzle wire harnesses, or tying the Bowden tube to the wire harness.  Ideally, the measured Z-Offset value should still be  0.20mm, +/- 0.2mm.  If your Z Offset is varying significantly between measurements, then something about your system's physical configuration is putting a variable stress on the gauge, which may not have been noticeable on the Creality stock configuration of firmware and activation force.
 
