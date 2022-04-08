@@ -86,10 +86,10 @@ This cable is sometimes trapped and pinched behind the drawer.
 If you shorted the display to the frame while flashing, the blank screen _may_ be temporary.  
 Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear.  Turn off the printer for 5 minutes or more and try re-flashing the display.
 
-## I cannot find the kernel files
+## I cannot find the kernel upgrade files
 Make sure that the name of the zip file you think contains the final release of version 6.1, make sure that the name of the .zip file you are using starts with: "CF6.1 - Final..."  If it doesn't, then you are looking in the wrong file.  Go here [https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1](https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1), scroll to the bottom, and download the correct file.
 
-## I followed one of the flashing reference videos and they don't copy any kernel files...
+## I followed one of the flashing reference videos and they don't copy any kernel upgrade files...
 Be aware that the videos we posted may have been recorded before version 6.1 Final was released.  As of version 6.1, flashing the kernel files to the display is NOT OPTIONAL, even if the folks in those videos don't do it.  [This video tutorial series](https://www.youtube.com/watch?v=Q6738aiEKkU&list=PLfDSKnF0RNcYDkxM5mYtyuvlTfMAMD-Nr) shows the correct way to find, copy and flash CF6.1-Final to your printer.
 
 ### I have leveling issues / my prints don't stick to the bed
@@ -117,8 +117,8 @@ Your Automatic Bed Leveling (ABL) system may not be working well.
 
   To mitigate the risk that the ABL function might be compromised by Electro-Magnetic Interference (EMI) from the heaters and fans, the Community Firmware - by default - turns-off the heaters and the part cooling fan during each probing event. (The hot end cooling fan is not controllable, so that remains an unmitigated risk.)  
 
- To accommodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Accuracy" button with which that behaviour can be turned off.   (Note: this setting impacts all probing activity  i.e. both Homing and ABL)
-The Developers caution that doing so may compromise the quality of your ABL mesh.
+ To accommodate users for whom the impact of the heater cycling behaviour on the nozzle temperature is unacceptable, the Community Firmware includes a "Better Accuracy" button.  (Note: this setting impacts all probing activity  i.e. both Homing and ABL)
+This behaviour can be switched off by deactivating the "Better Accuracy" switch at the top of the Calibrate->Leveling->Leveling Settings screen. The Developers caution that doing so may compromise the quality of your ABL mesh.
 
 **The Probe Activation Force may be wrong**
 
@@ -131,33 +131,41 @@ If the measured ABL mesh values and/or the measured Z=0 (Home) value are higher 
 
 #### My prints don't stick to the bed
 
-Sometimes, bad adhesion is just about cleanliness (or the lack thereof.)  A little bit of finger grease can go a long way, when heated to 50-70 degrees C.  Like oil in a frying pan, it does not stay only where you put it. Like the food in that pan, plastic will not stick to oil or grease.
-Try cleaning your bed with hot soapy water. 
+Sometimes, bad adhesion is just about cleanliness (or the lack thereof.)  A little bit of finger grease can go a long way, when heated to 50-70 degC.  Like oil in a frying pan, it does not stay only where you put it. Like the food in that pan, plastic will not stick to oil or grease.
+Try cleaning your bed with hot water and dish soap. 
 If your print bed is PEI or PEX, try roughing-up the surface with 000 steel wool or 1200-grit sandpaper.
 If you are desperate, you might try an adhesion helper, like hairspray, glue stick, or one of the bespoke commercial products.
 
 ## My nozzle is driven into the bed
+
 If Creality's "Black Box" ABL system on that breakout board is not sensing enough of a change from the strain gauge, it can drive the head down as far as the Marlin firmware is programmed to allow (2mm in the Community Firmware) before stopping. If the printer is not able to push the nozzle that far, the motor will just keep trying to lower the head further until you power-off the machine.  This behaviour has been known to press a dimple into expensive flexible print beds...    
 
 1. Verify that the ABL system can detect the nozzle striking something (or vice versa)
+
 To determine whether the Black Box is able to detect the nozzle striking the bed, try tapping on the nozzle with an allen key and watch the little blue LED on that break-out board.  If the LED flashes, then the system is working, move on to Check the Optical sensor.
 
 2. Check that the optical sensor subsystem is working
-Ensure that the metal probe attached to the gantry is pointing straight down (some have been bent during shipping).
-Ensure that the metal probe descends in between the two short arms of the optical sensor before the nozzle reqches the bed. Some users have found that their nozzle encounters the bed before that metal tab descends into the optical sensor.  There is a printable mount on repositores like Thingiverse that allows you to mount the optical sensor higher, if required. (There's your clue that you are not the first to have this problem)
-Ensure that the optical sensor is properly connected. You can verify this by running command `M119` from a serial monitor, blocking the optical sensor, and running the command again. You should see a difference in the output, regarding the `probe_en` endstop. 
+
+* Ensure that the metal probe attached to the gantry is pointing straight down (some have been bent during shipping).
+* Ensure that the metal probe descends in between the two short arms of the optical sensor before the nozzle reqches the bed. Some users have found that their nozzle encounters the bed before that metal tab descends into the optical sensor.  There is a printable mount on repositores like Thingiverse that allows you to mount the optical sensor higher, if required. (There's your clue that you are not the first to have this problem)
+* Ensure that the optical sensor is properly connected. You can verify this by running command `M119` from a serial monitor, blocking the optical sensor, and running the command again. You should see a difference in the output, regarding the `probe_en` endstop. 
 
 If the sensor is not working, and if you have one of the Kickstarter machines, those shipped with a spare optical sensor - try installing that.
-If your optical sensor is broken and you have no spare, [build the firmware yourself](https://damsteen.nl/blog/2021/01/08/how-to-compile-cr6community-marlin-with-vscode-platformio) with the option '#define PROBE_ACTIVATION_SWITCH` commented out.
+
+If your optical sensor is broken and you have no spare, you can [build the firmware yourself](https://damsteen.nl/blog/2021/01/08/how-to-compile-cr6community-marlin-with-vscode-platformio) with the option '#define PROBE_ACTIVATION_SWITCH` commented out.
 
 3. Update your firmware to version 6.1
-A previous release of the community firmware was (incorrectly) tolerant of the optical sensor being connected incorrectly. On the v4.5.3 board it should be connected to port J2. On the 1.1 ERA board, it should be connected to J705.
+
+A previous release of the community firmware was (incorrectly) tolerant of the optical sensor being connected incorrectly. 
+* On the 4.5.2 board, it should be connected to J1.
+* On the v4.5.3 board it should be connected to port J2. 
+* On the 1.1 ERA board, it should be connected to J705.
 
 
 ## My printer reboots when printing (Creality v4.5.2 boards)
 
-Make sure your SD card isn't corrupt. Also some v4.5.2 boards do not like some types of SD cards.
+Make sure your SD card isn't corrupt. Also some v4.5.2 boards do not "like" some types of SD cards.
 
-A small number of v4.5.2 boards also get overloaded by the more features that are enabled by the firmware. For most boards it isn't an issue, but some particular v4.5.2 boards are unstable. Nothing you can do, stock firmware for you only - or upgrade to a v4.5.3 or [a BigTreeTech SKR CR6 board](https://damsteen.nl/blog/2021/01/24/bigtreetrech-skr-cr6-review).
+A small number of v4.5.2 boards also get overloaded by the more features that are enabled by the firmware. For most boards it isn't an issue, but some particular v4.5.2 boards are unstable. Nothing you can do, stock firmware for you only - or upgrade to a CR-ERA v1.1.0.3 or [a BigTreeTech SKR CR6 board](https://damsteen.nl/blog/2021/01/24/bigtreetrech-skr-cr6-review).
 
 You can also try `CF[version]-cr6-se-v4.5.2-mb-no-watchdog-[date].zip` firmware, but be aware: if the firmware would freeze then there is nothing that prevents the printer from overheating. Use with caution!
