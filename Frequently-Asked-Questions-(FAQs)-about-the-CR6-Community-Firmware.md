@@ -19,7 +19,7 @@ You can turn that behaviour off by deactivating the "Better Accuracy" switch at 
 ![era1 1 0 3_Layout](https://user-images.githubusercontent.com/36551518/162259301-2d5b5bdf-805c-48fa-a4d7-64a25cd79884.jpg)
 
 ## I have a v1.1-ERA motherboard. What firmware do I flash?
-![image](https://user-images.githubusercontent.com/36551518/162470922-3dbbfc5f-8ee9-42af-b9e4-d9ca902a8714.png)
+![image](https://user-images.githubusercontent.com/36551518/162472692-0c9378cd-198e-418b-b204-6e30db5cc55f.png)
 
 All CF6 users on our Discord confirm to us that their ERA-based system works correctly, after flashing the v4.5.3 firmware.  You do, however, need to ensure that the optical sensor is plugged into J705 on the ERA board.  Creality firmware seems tolerant of that sensor being connected to the socket J706, but the Community Firmware is not.  
 
@@ -80,6 +80,7 @@ Take a close-up picture of the display connector header pins on the display PCB 
 Try lightly sanding those pins, then reconnect & test again for display operation.
 
 **Check the display cable where it passes behind the drawer**
+![image](https://user-images.githubusercontent.com/36551518/162473676-b326f69e-178e-4e93-bd96-77186ef24e3b.png)
 
 This cable is sometimes trapped and pinched behind the drawer.
 
@@ -89,6 +90,8 @@ If you shorted the display to the frame while flashing, the blank screen _may_ b
 Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear.  Turn off the printer for 5 minutes or more and try re-flashing the display.
 
 ## I cannot find the kernel upgrade files
+![image](https://user-images.githubusercontent.com/36551518/162472235-4d4bab85-ba4b-43b8-9def-0c7a00c0dc10.png)
+
 Make sure that the name of the zip file you think contains the final release of version 6.1, make sure that the name of the .zip file you are using starts with: "CF6.1 - Final..."  If it doesn't, then you are looking in the wrong file.  Go here [https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1](https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1), scroll to the bottom, and download the correct file.
 
 ## I followed one of the flashing reference videos and they don't copy any kernel upgrade files...
