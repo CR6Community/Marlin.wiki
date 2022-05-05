@@ -232,7 +232,19 @@ A previous release of the community firmware was (incorrectly) tolerant of the o
 * On the 1.1 ERA board, it should be connected to J705.
 
 ***
+## I want to flash my printer back to Creality stock - how do I do that?
 
+Creality does not include any DGUS2 kernel files in their distributions, but we have feedback from users that suggests this version of Creality stock firmware does run on the CR6 after flashing the printer with CF6.1-Final and the v3.5 kernel upgrade files:
+
+https://img.staticdj.com/0169cd61ccd233c7ba9c501dec15228b.zip
+
+CAUTION: There are multiple versions of firmware in that zip file 
+
+The pair marked version 2.1.0.8 have bee confirmed to work with DGUS2v3.5 and a 4.5.3/1.1.0.3 motherboard. (ignore the .7z file in that folder.)
+![image](https://user-images.githubusercontent.com/36551518/166966277-8df3cd09-08cb-4ff0-b1bc-81842e9f9d0d.png)
+
+
+***
 ## My printer reboots when printing (Creality v4.5.2 boards)
 
 Make sure your SD card isn't corrupt. Also some v4.5.2 boards do not "like" some types/brands of SD cards.
