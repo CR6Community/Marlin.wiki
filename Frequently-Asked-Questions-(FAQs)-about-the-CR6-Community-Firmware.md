@@ -240,7 +240,7 @@ https://img.staticdj.com/0169cd61ccd233c7ba9c501dec15228b.zip
 
 CAUTION: There are multiple versions of firmware in that zip file 
 
-The pair marked version 2.1.0.8 have bee confirmed to work with DGUS2v3.5 and a 4.5.3/1.1.0.3 motherboard. (ignore the .7z file in that folder.)
+The pair marked "9-language" version 2.1.0.8 have been confirmed to work with DGUS2v3.5 and a 4.5.3/1.1.0.3 motherboard. (ignore the .7z file in that folder.)
 ![image](https://user-images.githubusercontent.com/36551518/166966277-8df3cd09-08cb-4ff0-b1bc-81842e9f9d0d.png)
 
 
