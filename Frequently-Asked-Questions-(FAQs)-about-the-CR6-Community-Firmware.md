@@ -95,11 +95,18 @@ Four possible causes of this issue have been identified by our users:
 
 ***
 
-### The CF6.1 display firmware only runs on DGUS2 v3.5
+### The CF6.1 display firmware bundled with the motherboard firmware only runs on DGUS2 v3.5
 
-The Creality stock firmware has been running on DGUS2 v3.4.  There is also a DGUS2  v4.0, which has been seen on at least one system, though the user could not answer how that got flashed to their display.  It is possible that Creality are now shipping replacement displays and/or new printers with 4.0 preinstalled...
+In June 2021, when CF6.1 was released, all CR6 printers were understood to be sold flashed and calibrated with DGUS2 v3.5 or less. The Touchscreen firmware was therefore bundled with a "kernel upgrade" folder containing three BIN files which ensured that the display OS was v3.5 when the firmware was installed.
 
-CF6.0 installed DGUS2 v3.5 by default, but if this is the first time you have ever flashed the Community Firmware to your display, and you are trying to flash the firmware for Commuity Firmware version 6.1 or higher, then **you must follow the instructions to copy the DWIN kernel files from the folder called "CR-6 kernel upgrade" into the DWIN_SET folder on the SD card, before you flash the display.** This step is NOT OPTIONAL, if you are getting a blank display after flashing.  The display hardware is not able to read or display the Community Firmware 6.1 controller screens, if it is not flashed with DGUS 3.5.
+In the first quarter of 2022, we began to hear of printers running and calibrated with DGUS2 v4.5 or higher. 
+Then we learned that:
+   1. Installing the DWIN_SET on DGUS2 v4.5 (i.e. not flashing the kernel upgrade files) resulted in a blank screen (clearly backlit, but no menu displayed.)
+   2. Installing DGUS2 v3.5 on those displays caused problems because the v4.5 calibration was not compatible with the v3.5 OS. Users found that pressing the menu buttons did not activate the buttons.  The screen was touch-sensitive, but the printer menu was non-functional.
+
+To resolve this problem, we have now published a refactored version of DWIN_SET and revised instructions.  The refactored version will run on all versions of DGUS2 v2.0 or higher, so no kernel upgrade files are required.
+
+This video tutorial explains the issue and the solution: https://youtu.be/IdOybKu1nn8
 
 ***
 
