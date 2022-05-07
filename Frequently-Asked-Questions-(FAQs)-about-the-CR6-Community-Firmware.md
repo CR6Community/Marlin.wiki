@@ -95,7 +95,7 @@ Four possible causes of this issue have been identified by our users:
 
 ***
 
-### The CF6.1 display firmware bundled with the motherboard firmware only runs on DGUS2 v3.5
+### The CF6.1 display firmware bundled with the motherboard firmware only runs on DGUS2 v3.5. You may need the refactored DWIN_SET...
 
 In June 2021, when CF6.1 was released, all CR6 printers were understood to be sold flashed and calibrated with DGUS2 v3.5 or less. The Touchscreen firmware was therefore bundled with a "kernel upgrade" folder containing three BIN files which ensured that the display OS was v3.5 when the firmware was installed.
 
