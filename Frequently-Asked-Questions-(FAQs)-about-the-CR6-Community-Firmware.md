@@ -22,6 +22,10 @@ You can turn that behaviour off by deactivating the "Better Accuracy" switch at 
 ![4 5 3 mainboard_annotated](https://user-images.githubusercontent.com/36551518/162257804-8ad60c80-5942-4d10-9fb0-1f1588cabb02.png)
 ![era1 1 0 3_Layout](https://user-images.githubusercontent.com/36551518/162259301-2d5b5bdf-805c-48fa-a4d7-64a25cd79884.jpg)
 
+And this is the BTT SKR CR6 motherboard, in case you have none of the above...
+
+![image](https://user-images.githubusercontent.com/36551518/169708030-00480f84-a3f3-4a87-9c2e-c570f3c176fb.png)
+
 ***
 
 ## I have a v1.1-ERA motherboard. What firmware do I flash?
