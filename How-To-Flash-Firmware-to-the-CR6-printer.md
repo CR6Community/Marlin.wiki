@@ -1,34 +1,34 @@
 ***
-# How To Flash Firmware to the CR6 printer
 
-**WAIT!  If you prefer to watch videos - you might prefer to go here, instead:** https://www.youtube.com/playlist?list=PLfDSKnF0RNcYDkxM5mYtyuvlTfMAMD-Nr
+## WAIT!  If you prefer to watch videos - you might prefer to go here, instead:** https://www.youtube.com/playlist?list=PLfDSKnF0RNcYDkxM5mYtyuvlTfMAMD-Nr
 
-**NO, WAIT!! If your intention is to install the Community Firmware to "try", expecting to be able to revert to Creality stock firmware if you change your mind, please read the last section on this page first!  We cannot guarantee that there will be a way to revert your printer to its "as-received" condition.
+## NO, WAIT!! If your intention is to install the Community Firmware to "try", expecting to be able to revert to Creality stock firmware if you change your mind, please read the last section on this page first!  We cannot guarantee that there will be a way to revert your printer to the "as-received" condition.
 
-## First, figure-out which "variant" of printer you have!
+# First, figure-out which "variant" of printer you have!
 
 Creality has delivered multiple variants of CR6 printer and they do not all work with the same pre-compiled Community firmware.
+Some of the modifications you make to your printer may also require you to compile your own "flavour" of this firmware.
 
 Only you - the owner-operator of your printer - can determine with confidence to which machine you are flashing.
 If you can not make this determination with confidence, you should not try to flash any firmware to your printer.  You may instead just render your printer unuseable...
 
-e.g. Kickstarter CR6-SE printers were delivered with Creality v1.x firmware and a DGUS2 kernel which they did not include on the SD card and copies of which have not been found online.  If you flash the DGUS kernel upgrade files to such a printer, there may be no road back to restore it to stock.
+e.g. Kickstarter CR6-SE printers were delivered with Creality v1.x firmware and a DGUS2 kernel which they did not include on the SD card and copies of which have not been found online.  If you flash the DGUS kernel upgrade files to such a printer, there may be no road back to restore those printers to stock.
 
-### Identify the Model
+## Identify the Model
 
 You probably know this one - CR6 is available in two models:
 1. CR6-SE
 2. CR6-MAX
 
-### Identify the Motherboard
+## Identify the Motherboard
 
 Yes, you probably have to open the control board case to inspect the board for this one.
-See this page for more details: 
+See [this](https://github.com/CR6Community/Marlin/wiki/How-To-Identify-the-Motherboard-in-your-CR6-Printer)page for more details.
 
-### If you have installed a BTT TFT display
+## If you have installed a BTT TFT display
 You can skip the following sections talking about DWIN displays - they do not apply to you.
 
-### If you have a DWIN TFT display: identify the version of DGUS2 kernel currently installed on your display
+## If you have a DWIN TFT display: identify the version of DGUS2 kernel currently installed on your display
 
 Approximately December 2021, Creality started delivering CR6 printers with displays flashed with DGUS2* v4.5 or higher.
 (*DGUS2 is the operating system on the DWIN Thin-Film Transistor (TFT) display.)
@@ -41,9 +41,9 @@ Much easier all-around to just figure out what you are modifying, before you sta
 
 As mentioned above, Kickstarter CR6-SE printers were delivered with Creality v1.x firmware and a DGUS2 kernel which they did not include on the SD card and copies of which have not been found online.  If you flash the DGUS kernel upgrade files to such a printer, there may be no road back to restore it to stock.
 
-#### Here's how:
 You need to make an informed decision about whether or not to flash DGUS2 v3.5 kernel upgrade files to your display, based on this quick test:
 
+### Here's how:
 1. Find a microSD card
 2. Partition the card per the Master Boot Record (MBR) standard (DOS mode on a MAC) (GUID Partition Table (GPT) will not work with the display.)
 3. Format the card to FAT32, with 4096 allocation unit (sector) size. (This requires a partition size of 16GB or less)
@@ -65,13 +65,13 @@ Download instead the REFACTORED Touchscreen firmware from the [CR6Community/CR-6
 
 ## If your display is flashed with DGUS2 v3.6, v3.7, v3.8, v3.9, v4.0, v4.1, v4.2 v4.3 or v4.4
 
-You can safely install the Touchscreen firmware in the applicable Community Firmware .zip file, BUT you should first try doing so **without** installing the kernel upgrade files.  We expect it to work, and it will save you looking for the DGUS2 bin files later, if you decide to revert to the stock firmware.
+You can safely install the Touchscreen firmware in the applicable Community Firmware .zip file, BUT you should first try doing so **without** installing the kernel upgrade files.  We expect it to work, and it will save you looking for the DGUS2 bin files later, if you decide to revert to the stock firmware. **BUT: If it does NOT work, use the REFACTORED Touchscreen firmware instead!** (See previous section)
 
 ## If your display is flashed with DGUS2 v3.5 or less
 
 You can safely follow the readme instructions bundled with the Touchscreen firmware in the applicable Community Firmware .zip file.
 
-## Look for the latest pre-compiled firmware specifically configured for your variant in the Releases section of the Community/Marlin repository
+# Look for the latest pre-compiled firmware specifically configured for your variant in the Releases section of the Community/Marlin repository
 
 The Marlin software on which the CF is based requires that some configuration "switches" be set before compiling the firmware.
 The Community Firmware developers maintain a limited set of basic Community Firmware configurations in the Releases section of the repository. 
@@ -83,13 +83,13 @@ The Community Firmware developers maintain a limited set of basic Community Firm
 If you have a modified printer that needs an unsupported configuration, you will need instead to learn how to compile your own firmware.
 
 
-## Now follow the README instructions bundled in with the applicable .zip file
+# Now follow the README instructions bundled in with the applicable .zip file
 
 BUT remember that those files were released BEFORE Creality changed the game by flashing DGUS2 v4.5 or higher, to their displays, so
 REMEMBER to follow the applicable instructions above, based on which DGUS2 you have on yours!
 
 
-## I want to flash my printer back to Creality stock - how do I do that?
+# I want to flash my printer back to Creality stock - how do I do that?
 
 Well, as they say, "We are sorry to see you "go"."
 
