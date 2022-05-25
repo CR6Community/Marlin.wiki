@@ -34,7 +34,7 @@ You can skip the following sections talking about DWIN displays - they do not ap
 Approximately December 2021, Creality started delivering CR6 printers with displays flashed with DGUS2* v4.5 or higher.
 (*DGUS2 is the operating system on the DWIN Thin-Film Transistor (TFT) display.)
 
-Creality makes no mention of this change in their documentation or support pages, but you need to know before you flash the Touchscreen firmware,
+Creality makes no mention of this change in their documentation or support pages, but **you need to know what is on there, before you flash the Community 6.1-Final (or prior) Touchscreen firmware**,
 * The Touchscreen firmware bundled in with the Community Firmware at versions 6.1-Final and prior is NOT compatible with DGUS2 variants other than v3.5. 
 * Flashing v3.5 kernel "upgrade" files to a screen previously flashed with DGUS2 v4.5 requires additional steps to recalibrate the display and going back to stock gets even more complicated.  
 
