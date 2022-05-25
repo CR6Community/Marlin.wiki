@@ -91,6 +91,17 @@ If you have a modified printer that needs an unsupported configuration, you will
 BUT remember that those files were released BEFORE Creality changed the game by flashing DGUS2 v4.5 or higher, to their displays, so
 REMEMBER to follow the applicable instructions above, based on which DGUS2 you have on yours!
 
+# HELP! - Flashing did not work!
+
+Rats!
+
+While we know the firmware flashes just fine on all of our machines, we sometimes find that Creality has modified their design (e.g they changed from 4.5.3 to 1.1.0.3 motherboard, they started flashing different variations of DGUS (1.4, 3.4, 4.1, 4.5, etc.), they moved some of the pins and connectors... So we sometimes learn there really is a new problem to be debugged.  A lot of the time, though, a user has just not followed the documented instructions.  Your first best bet when flashing does not work is to go back over the instructions and figure out whether you skipped a step or did something we caution against.
+
+The second most likely culprit is the SD card.
+Sectors go bad, bootloader routines are "touchy", motherboards may work with cards that displays will not, or vice versa.
+If all else fails, try deep-formatting the card.
+
+Hopefully, the troubleshooting FAQs on this page will help you figure out what happened and how to recover: [FAQs](https://github.com/CR6Community/Marlin/wiki/Frequently-Asked-Questions-(FAQs)-about-the-CR6-Community-Firmware)
 
 # I want to flash my printer back to Creality stock - how do I do that?
 
