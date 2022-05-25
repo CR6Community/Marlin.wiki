@@ -9,22 +9,6 @@ That is by design, to improve bed leveling accuracy. It impacts all probing acti
 
 You can turn that behaviour off by deactivating the "Better Accuracy" switch at the top of the Calibrate->Leveling->Leveling Settings screen (not recommended).
 
-***
-
-## How do I know if I have a Creality v4.5.2 or v4.5.3 or ERA1.1 motherboard?
-
-- You can open your printer - the motherboard version is printed on the face of the board, as highlighted in the pictures below.
-- IF you know that the motherboard in your printer was never replaced, then these guidelines may help you make a reasonable guess:
-   - If you have a CR-6 with a serial number before December 2020 (P202J*[month]*K[number]) you will have a v4.5.2 motherboard
-   - If your stock firmware was v1.0.3.7 or v1.0.2 you have a v4.5.2 motherboard
-   - If your stock firmware was v1.4.x or higher, you have a v4.5.3 or 1.1 ERA motherboard
-![4 5 2 mainboard_annotated](https://user-images.githubusercontent.com/36551518/162257740-e127402d-8512-4769-b223-45379f0c8396.png)
-![4 5 3 mainboard_annotated](https://user-images.githubusercontent.com/36551518/162257804-8ad60c80-5942-4d10-9fb0-1f1588cabb02.png)
-![era1 1 0 3_Layout](https://user-images.githubusercontent.com/36551518/162259301-2d5b5bdf-805c-48fa-a4d7-64a25cd79884.jpg)
-
-And this is the BTT SKR CR6 motherboard, in case you have none of the above...
-
-![image](https://user-images.githubusercontent.com/36551518/169708030-00480f84-a3f3-4a87-9c2e-c570f3c176fb.png)
 
 ***
 
@@ -241,19 +225,6 @@ A previous release of the community firmware was (incorrectly) tolerant of the o
 * On the 4.5.2 board, it should be connected to J1.
 * On the v4.5.3 board it should be connected to port J2. 
 * On the 1.1 ERA board, it should be connected to J705.
-
-***
-## I want to flash my printer back to Creality stock - how do I do that?
-
-Creality does not include any DGUS2 kernel files in their distributions, but we have feedback from users that suggests this version of Creality stock firmware does run on the CR6 after flashing the printer with CF6.1-Final and the v3.5 kernel upgrade files:
-
-https://img.staticdj.com/0169cd61ccd233c7ba9c501dec15228b.zip
-
-CAUTION: There are multiple versions of firmware in that zip file 
-
-The pair marked "9-language" version 2.1.0.8 have been confirmed to work with DGUS2v3.5 and a 4.5.3/1.1.0.3 motherboard. (ignore the .7z file in that folder.)
-![image](https://user-images.githubusercontent.com/36551518/166966277-8df3cd09-08cb-4ff0-b1bc-81842e9f9d0d.png)
-
 
 ***
 ## My printer reboots when printing (Creality v4.5.2 boards)
