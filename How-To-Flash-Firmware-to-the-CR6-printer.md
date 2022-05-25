@@ -23,7 +23,8 @@ You probably know this one - CR6 is available in two models:
 ## Identify the Motherboard
 
 Yes, you probably have to open the control board case to inspect the board for this one.
-See [this](https://github.com/CR6Community/Marlin/wiki/How-To-Identify-the-Motherboard-in-your-CR6-Printer)page for more details.
+
+See this page for more details: [How To Identify the Motherboard in your CR6 Printer](https://github.com/CR6Community/Marlin/wiki/How-To-Identify-the-Motherboard-in-your-CR6-Printer)
 
 ## If you have installed a BTT TFT display
 You can skip the following sections talking about DWIN displays - they do not apply to you.
