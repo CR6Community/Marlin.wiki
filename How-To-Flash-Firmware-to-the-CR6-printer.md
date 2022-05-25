@@ -64,6 +64,8 @@ You need to make an informed decision about whether or not to flash DGUS2 v3.5 k
 DO NOT install the Touchscreen firmware bundled with the Community Firmware .zip file.
 Download instead the REFACTORED Touchscreen firmware from the [CR6Community/CR-6-touchscreen Repository](https://github.com/CR6Community/CR-6-touchscreen), and follow those README instructions precisely.
 
+NOTE: If you "did the guy-thing" and flashed your v4.5 system with v3.5 before reading this guide, the README with the REFACTORED firmware will guide you on how to flash back to v4.5. 
+
 ## If your display is flashed with DGUS2 v3.6, v3.7, v3.8, v3.9, v4.0, v4.1, v4.2 v4.3 or v4.4
 
 You can safely install the Touchscreen firmware in the applicable Community Firmware .zip file, BUT you should first try doing so **without** installing the kernel upgrade files.  We expect it to work, and it will save you looking for the DGUS2 bin files later, if you decide to revert to the stock firmware. **BUT: If it does NOT work, use the REFACTORED Touchscreen firmware instead!** (See previous section)
