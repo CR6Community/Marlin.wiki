@@ -21,7 +21,9 @@ The easiest way to find the current DGUS2 version is to flash an EMPTY DWIN_SET 
 
 Here is an example of a display which arrived from an online vendor, in a Creality box, with no documentation:
 ![image](https://user-images.githubusercontent.com/36551518/170391157-72e0e773-9b66-4cbc-a01b-555457d9bac2.png)
-DGUS2 v1.4 happens to be the version of DGUS that was installed on the Kickstarter printers.  It is quite out of date, now, and we have not found the .BIN file online or on the SD card that Creality provided with the printers.  Once this display is flashed with another version of DGUS2, there will be no way back...
+DGUS2 v1.4 happens to be the version of DGUS that was installed on the Kickstarter printers.  It is quite out of date, now, but it is still bundled in with the 17 May 2020 (Kickstarter) firmware on [the Creality Google Drive.](https://drive.google.com/drive/folders/10-Np-x-ZU_1rkUA9M2IH99KnLTq3AZGd).
+It is also available in the September 2020 v1.0.2 firmware downloadable from [https://forums.creality3dofficial.com/download/cr-series/cr-6-se/](https://forums.creality3dofficial.com/download/cr-series/cr-6-se/) 
+
 
 ### NOTE: If you did not know this before, you just learned something very important about DWIN_SET and DWIN displays:
 
