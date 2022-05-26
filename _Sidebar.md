@@ -5,4 +5,5 @@
 
 # TROUBLESHOOTING GUIDES
 ## [Troubleshooting Problems with Firmware Flashing](https://github.com/CR6Community/Marlin/wiki/Troubleshooting-Problems-with-Firmware-Flashing)
+## [Troubleshooting Problems with Bed Adhesion](https://github.com/CR6Community/Marlin/wiki/Troubleshooting-Problems-with-Bed-Adhesion)
 ## [Other FAQs](https://github.com/CR6Community/Marlin/wiki/Frequently-Asked-Questions-(FAQs)-about-the-CR6-Community-Firmware)
