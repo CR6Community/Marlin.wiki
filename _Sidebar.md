@@ -1,6 +1,7 @@
 # HOW-TOs
-## [How to Flash the Community Firmware to your CR6 Printer](https://github.com/CR6Community/Marlin/wiki/How-To-Flash-Firmware-to-the-CR6-printer)
+## [How To Identify Which DGUS2 OS is On Your DWIN Display](https://github.com/CR6Community/Marlin/wiki/How-To-Identify-Which-DGUS2-OS-is-On-Your-DWIN-Display)
 ## [How To Identify the Motherboard in your CR6 Printer](https://github.com/CR6Community/Marlin/wiki/How-To-Identify-the-Motherboard-in-your-CR6-Printer)
+## [How to Flash the Community Firmware to your CR6 Printer](https://github.com/CR6Community/Marlin/wiki/How-To-Flash-Firmware-to-the-CR6-printer)
 
 # TROUBLESHOOTING GUIDES
 ## [FAQs](https://github.com/CR6Community/Marlin/wiki/FAQs)
