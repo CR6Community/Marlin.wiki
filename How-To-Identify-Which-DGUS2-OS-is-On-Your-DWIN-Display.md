@@ -19,7 +19,12 @@ The easiest way to find the current DGUS2 version is to flash an EMPTY DWIN_SET 
 * put the display case back together, if you need to take a time-out, or 
 * continue to the next steps, if you now intend to flash the Community Firmware.
 
+Here is an example of a display which arrived from an online vendor, in a Creality box, with no documentation:
+![image](https://user-images.githubusercontent.com/36551518/170391157-72e0e773-9b66-4cbc-a01b-555457d9bac2.png)
+DGUS2 v1.4 happens to be the version of DGUS that was installed on the Kickstarter printers.  It is quite out of date, now, and we have not found the .BIN file online or on the SD card that Creality provided with the printers.  Once this display is flashed with another version of DGUS2, there will be no way back...
 
 ### NOTE: If you did not know this before, you just learned something very important about DWIN_SET and DWIN displays:
 
 Although the displays do have a serial interface connected to the mainboard, some programming of DWIN displays can ONLY be done by loading something into a folder called DWIN_SET on a USB card and "flashing" that content to the display, by cycling power ON.
+
+The display bootloader is actually programmed to look in the root directory of the card for that folder, by that exact name, including the capitalization. It will ignore everything else on the card.
