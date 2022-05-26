@@ -4,4 +4,4 @@
 ## [How to Flash the Community Firmware to your CR6 Printer](https://github.com/CR6Community/Marlin/wiki/How-To-Flash-Firmware-to-the-CR6-printer)
 
 # TROUBLESHOOTING GUIDES
-## [FAQs][(https://github.com/CR6Community/Marlin/wiki/FAQs)](https://github.com/CR6Community/Marlin/wiki/Frequently-Asked-Questions-(FAQs)-about-the-CR6-Community-Firmware)
+## [FAQs](https://github.com/CR6Community/Marlin/wiki/FAQs)](https://github.com/CR6Community/Marlin/wiki/Frequently-Asked-Questions-(FAQs)-about-the-CR6-Community-Firmware)
