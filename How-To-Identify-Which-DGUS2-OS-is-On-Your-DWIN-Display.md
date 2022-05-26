@@ -19,6 +19,7 @@ The easiest way to find the current DGUS2 version is to flash an EMPTY DWIN_SET 
 * put the display case back together, if you need to take a time-out, or 
 * continue to the next steps, if you now intend to flash the Community Firmware.
 
-NOTE: If you did not know this before, you just learned something very important about DWIN_SET and DWIN displays:
+
+### NOTE: If you did not know this before, you just learned something very important about DWIN_SET and DWIN displays:
 
 Although the displays do have a serial interface connected to the mainboard, some programming of DWIN displays can ONLY be done by loading something into a folder called DWIN_SET on a USB card and "flashing" that content to the display, by cycling power ON.
