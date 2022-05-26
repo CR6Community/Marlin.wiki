@@ -31,33 +31,20 @@ You can skip the following sections talking about DWIN displays - they do not ap
 
 ## If you have a DWIN TFT display: identify the version of DGUS2 kernel currently installed on your display
 
+You need to make an informed decision about whether or not to flash DGUS2 v3.5 kernel upgrade files to your display
+
 Approximately December 2021, Creality started delivering CR6 printers with displays flashed with DGUS2* v4.5 or higher.
 (*DGUS2 is the operating system on the DWIN Thin-Film Transistor (TFT) display.)
 
-Creality makes no mention of this change in their documentation or support pages, but **you need to know what is on there, before you flash the Community 6.1-Final (or prior) Touchscreen firmware**,
+Creality makes no mention of this change in their documentation or support pages, but **you need to know what is on there, before you flash the Community 6.1-Final (or prior) Touchscreen firmware**.
+
 * The Touchscreen firmware bundled in with the Community Firmware at versions 6.1-Final and prior is NOT compatible with DGUS2 variants other than v3.5. 
 * Flashing v3.5 kernel "upgrade" files to a screen previously flashed with DGUS2 v4.5 requires additional steps to recalibrate the display and going back to stock gets even more complicated.  
+* As mentioned above, Kickstarter CR6-SE printers were delivered with Creality v1.x firmware and a DGUS2 kernel which they did not include on the SD card and copies of which have not been found online.  If you flash the DGUS kernel upgrade files to such a printer, there may be no road back to restore it to stock.
 
 Much easier all-around to just figure out what you are modifying, before you start.
 
-As mentioned above, Kickstarter CR6-SE printers were delivered with Creality v1.x firmware and a DGUS2 kernel which they did not include on the SD card and copies of which have not been found online.  If you flash the DGUS kernel upgrade files to such a printer, there may be no road back to restore it to stock.
-
-You need to make an informed decision about whether or not to flash DGUS2 v3.5 kernel upgrade files to your display, based on this quick test:
-
-### Here's how:
-1. Find a microSD card
-2. Partition the card per the Master Boot Record (MBR) standard (DOS mode on a MAC) (GUID Partition Table (GPT) will not work with the display.)
-3. Format the card to FAT32, with 4096 allocation unit (sector) size. (This requires a partition size of 16GB or less)
-4. Create an EMPTY directory in the root of the card, named DWIN_SET
-5. With power off, insert that card into the microSD slot on the display PCB (You'll need to take the back off the display case, to find it.)
-6. Taking care not to short the PCB to anything, switch power on.
-7. If the display can read your card, the screen will turn blue, the version number of DGUS2 OS currently installed on your display will be written in white across the top of the screen. (Write that down or take a picture, for future reference.)
-8. You can ignore the other info on the screen.
-9. Power-off
-10. Remove the microSD card
-11. Either:
-* put the display case back together, if you need to take a time-out, or 
-* continue to the next steps, if you now intend to flash the Community Firmware.
+### Here is [How To Identify Which DGUS2 OS is On Your DWIN Display](https://github.com/CR6Community/Marlin/wiki/How-To-Identify-Which-DGUS2-OS-is-On-Your-DWIN-Display/)
 
 ## If your display is flashed with DGUS2 v4.5 or higher
 
