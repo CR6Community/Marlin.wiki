@@ -1,5 +1,12 @@
 ***
 
+## Does it matter if I flash the touch screen or motherboard firmware first?
+
+No - you can flash in either order or you can flash both at once. You can also flash both at once, if you wish.
+Until you have flashed both motherboard and display to the same release, though, the system will not work correctly.
+
+***
+
 ## I'm having trouble flashing the touch screen firmware / things aren't working / I'm seeing garbled or missing text
 
 Try reflashing your touch screen firmware. Read [the flashing instructions](https://github.com/CR6Community/CR-6-touchscreen/blob/extui/src/README.md) *carefully*. The DWIN stock touch screen is *very* picky when it comes to SD cards. Sorry, we nor Creality can't change this.
