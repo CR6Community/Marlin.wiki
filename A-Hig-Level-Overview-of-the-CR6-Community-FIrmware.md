@@ -6,7 +6,9 @@ Ok, what now?
 
 Marlin is an Open-Source firmware, specifically designed to be used in 3D Printer and CNC machines.
 
-[This site provides a very thorough overview of Marlin](https://marlinfw.org/docs/basics/introduction.html), what it is and how it is used.
+[Their site provides a very thorough overview of Marlin](https://marlinfw.org), what it is and how it is used.
+
+[![image](https://user-images.githubusercontent.com/36551518/170824988-9c65b528-0115-4137-8f70-09ec48932658.png)](https://marlinfw.org/docs/basics/introduction.html)
 
 The CR6 Community Firmware (CF) 6.1-Final is based on version 2.0.8.1 of Marlin.
 
