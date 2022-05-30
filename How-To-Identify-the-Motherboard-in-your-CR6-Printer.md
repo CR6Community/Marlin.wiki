@@ -17,7 +17,7 @@ And this is the BTT SKR CR6 motherboard, in case you have none of the above...
 
 ***
 
-## I don't want to open my printer. What happens if I install the firmware for the v4.5.3 motherboard on my v4.5.2 motherboard
+## I don't want to open my printer. What happens if I install the firmware for the v4.5.3 motherboard on my v4.5.2 motherboard?
 
 No smoke - or at least, not due to the firmware. 
 
