@@ -44,6 +44,26 @@ A previous release of the community firmware was (incorrectly) tolerant of the o
 * On the v4.5.3 board it should be connected to port J2. 
 * On the 1.1 ERA board, it should be connected to J705.
 
+
+***
+## I have a BTT SKR CR6 board. How do I activate Neopixels?
+In the configs folder of the CF6.1 Release code, you will find examples for Configuration.h, Configuration_adv.h and Platformio.ini, to activate Neopixels on a CR6-SE. 
+[config/btt-skr-cr6-with-stock-creality-tft-neopixel](https://github.com/Thinkersbluff/CR6CommunityMarlin_BTTCR6/tree/extui/config/btt-skr-cr6-with-stock-creality-tft-neopixel)
+
+A utility like [WinMerge](https://winmerge.org/downloads/?lang=en) is ideal, for comparing your current configuration files to those examples, and for making the equivalent changes in yours. Then recompile.
+
+NOTE: The ellensp GitHub repo referenced in those files has since been taken down, so you need to make these two changes, to successfully compile:
+
+If your platformio.ini contains the highlighted line, you need to replace it with this:
+NeoPixel=https://github.com/bigtreetech/Adafruit_NeoPixel
+
+![](https://media.discordapp.net/attachments/783281341180411915/966527682705760297/platformio_ini.png)
+
+Same thing with ini/stm32f1.ini
+
+![](https://media.discordapp.net/attachments/783281341180411915/966529189555613726/stm32f1_ini.png)
+
+
 ***
 ## My printer reboots when printing (Creality v4.5.2 boards)
 
