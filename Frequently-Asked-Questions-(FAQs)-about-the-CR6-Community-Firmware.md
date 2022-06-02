@@ -72,3 +72,8 @@ Make sure your SD card isn't corrupt. Also some v4.5.2 boards do not "like" some
 A small number of v4.5.2 boards also get overloaded by the more features that are enabled by the firmware. For most boards it isn't an issue, but some particular v4.5.2 boards are unstable. Nothing you can do, stock firmware only, for you - or upgrade to a CR-ERA v1.1.0.3 or, if you can still find one, [a BigTreeTech SKR CR6 board](https://damsteen.nl/blog/2021/01/24/bigtreetrech-skr-cr6-review).
 
 You can also try `CF[version]-cr6-se-v4.5.2-mb-no-watchdog-[date].zip` firmware, but be aware: if the firmware does freeze then there is nothing that prevents the printer from overheating, with the watchdog timer function disabled. Use with caution!
+
+***
+## I would like to customize the Community Firmware configuration for my printer - How do I compile my own version?
+
+Our Dev @Sebazzz posted this online guide in his blog: https://damsteen.nl/blog/2021/01/08/how-to-compile-cr6community-marlin-with-vscode-platformio
