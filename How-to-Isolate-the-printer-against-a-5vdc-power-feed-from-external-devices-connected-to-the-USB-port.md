@@ -25,3 +25,5 @@ A small piece of tape over the 5vdc pin in the USB-A connector covers the power 
 
 ### You can install a power blocker between the external device and the usb cable
 The Power Blougher, for instance, is specifically marketed for this purpose.
+
+DISCLAIMER: As always, we accept no responsibility for any consequences of you acting on this advice. We do our best to help, but can not verify the correctness of all information provided. If you choose to act on this advice, understand that it is at your own risk.
