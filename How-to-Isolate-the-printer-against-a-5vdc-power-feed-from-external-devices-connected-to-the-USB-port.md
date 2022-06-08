@@ -22,6 +22,8 @@ You can unsolder or cut off diode D18.
 ## Alternatively
 ### You can modify the cable itself
 A small piece of tape over the 5vdc pin in the USB-A connector covers the power pin.
+OR
+You can cut the cable insulation to expose the power wire and cut and insulate that.
 
 ### You can install a power blocker between the external device and the usb cable
 The Power Blough-R, for instance, is specifically marketed for this purpose.
