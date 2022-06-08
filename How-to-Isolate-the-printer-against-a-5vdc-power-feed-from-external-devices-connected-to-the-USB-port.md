@@ -16,7 +16,7 @@ According to the knowledgeable on Reddit, Creality has started leaving that diod
 You can unsolder or cut off diode D17.
 
 ## On the 4.5.2 board
-You can unsolder or cut off diode D16.
+You can unsolder or cut off diode D18.
 
 
 ## Alternatively
