@@ -18,6 +18,8 @@ You can unsolder or cut off diode D17.
 ## On the 4.5.2 board
 You can unsolder or cut off diode D18.
 
+![](https://cdn.discordapp.com/attachments/759605585246421035/984167878817353818/image0.jpg)
+
 
 ## Alternatively
 ### You can modify the cable itself
