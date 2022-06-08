@@ -31,4 +31,7 @@ You can cut the cable insulation to expose the power wire and cut and insulate t
 The Power Blough-R, for instance, is specifically marketed for this purpose.
 https://www.th3dstudio.com/product/power-blough-r-pi-usb-power-blocker/
 
+### You can use a USB splitter with switchable ports and turn off the port power
+This tip contributed by a Community member who says the port still passes data, but disconnects the power line.
+
 # DISCLAIMER: As always, we accept no responsibility for any consequences of you acting on this advice. We do our best to help, but can not verify the correctness of all information provided. If you choose to act on this advice, understand that it is at your own risk.
