@@ -9,7 +9,7 @@ The nature and significance of problems caused by external devices connected to 
 On some, the mainboard processor may not reset properly when printer power is cycled, which can in-turn cause strange behaviours from the printer.
 
 # What can I do, to block the 5vdc?
-## On the latest (1.1.0.3-ERA boards, you may not need to do anything
+## On the latest (1.1.0.3-ERA) boards, you may not need to do anything
 According to the knowledgeable on Reddit, Creality has started leaving that diode (designated D601) off the board.  Since Creality does not consistently change board number when changing configuration, it is worth checking for the diode.  If you do find it installed, you can unsolder or cut it off.
 
 ## On the 4.5.3 board
