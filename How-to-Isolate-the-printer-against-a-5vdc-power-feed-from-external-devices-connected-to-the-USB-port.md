@@ -1,7 +1,8 @@
 # How does this 5vdc get in via the USB port?
 On motherboards affected by this issue, there is typically a diode connecting the 5vdc power pin on the USB connector to the motherboard Vcc bus.  Any external usb device connected to that port through a data or power cable will likely provide +5vdc power on that pin.
 
-# Is this a common issue? This particular issue may not be limited to CR6 or Creality printers, either.  
+# Is this a common issue? 
+Yes, at least prior to the 1.1.0.3-ERA motherboards.  This particular issue may not be limited to CR6 or Creality printers, either.  
 
 # What kind of problems can it cause?
 The nature and significance of problems caused by external devices connected to the USB port on CR6 printers can vary. On some printers, the display remains lit when the printer power is turned off.  
