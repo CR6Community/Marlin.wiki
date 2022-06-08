@@ -1,0 +1,26 @@
+# How does this 5vdc get in via the USB port?
+On motherboards affected by this issue, there is typically a diode connecting the 5vdc power pin on the USB connector to the motherboard Vcc bus.  Any external usb device connected to that port through a data or power cable will likely provide +5vdc power on that pin.
+
+# Is this a common issue?
+The nature and significance of problems caused by external devices connected to the USB port on CR6 printers can vary. This particular issue may not be limited to CR6 or Creality printers, either.  
+
+# What kind of problems can it cause?
+On some printers, the display remains lit when the printer power is turned off.  
+On some, the mainboard processor may not reset properly when printer power is cycled, which can in-turn cause strange behaviours from the printer.
+
+# What can I do, to block the 5vdc?
+## On the latest (1.1.0.3-ERA boards, you may not need to do anything
+According to the knowledgeable on Reddit, Creality has started leaving that diode (designated D106) off the board.  Since Creality does not consistently change board number when changing configuration, it is worth checking for the diode.  If you do find it installed, you can unsolder or cut it off.
+
+## On the 4.5.3 board
+You can unsolder or cut off diode D
+
+## On the 4.5.2 board
+You can unsolder or cut off diode D
+
+## Alternatively
+### You can modify the cable itself
+A small piece of tape over the 5vdc pin in the USB-A connector covers the power pin.
+
+### You can install a power blocker between the external device and the usb cable
+The Power Blougher, for instance, is specifically marketed for this purpose.
