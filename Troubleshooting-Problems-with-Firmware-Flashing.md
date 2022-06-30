@@ -1,5 +1,16 @@
 ***
 
+## After flashing the screen, I can see the main menu screen, but I can't get the buttons to work!
+
+This happens when you flash DGUS2 v3.5 (e.g. by flashing the Touchscreen Firmware + kernel upgrade files bundled with CF6.1) to a display that was calibrated to work with DGUS2 v4.5 or higher.
+
+If, instead, you flash the bundled Touchscreen firmware to a screen running DGUS2v4.5 (or higher) without the "kernel upgrade files", the screen will be blank.
+
+In either case, the problem and one solution are detailed in, "You may need the refactored DWIN_SET...", below.
+[This video](https://youtu.be/otaNJFLcuQ8) also explains the problem and demonstrates the solution.
+
+***
+
 ## After flashing the touch screen it only shows a black display
 
 Four possible causes of this issue have been identified by our users:
@@ -11,7 +22,9 @@ Four possible causes of this issue have been identified by our users:
 
 ***
 
-### The CF6.1 display firmware bundled with the motherboard firmware only runs on DGUS2 v3.5. You may need the refactored DWIN_SET...
+### You may need the refactored DWIN_SET...
+
+The CF6.1 display firmware bundled with the motherboard firmware only runs on DGUS2 v3.5. 
 
 In June 2021, when CF6.1 was released, all CR6 printers were understood to be sold flashed and calibrated with DGUS2 v3.5 or less. The Touchscreen firmware was therefore bundled with a "kernel upgrade" folder containing three BIN files which ensured that the display OS was v3.5 when the firmware was installed.
 
