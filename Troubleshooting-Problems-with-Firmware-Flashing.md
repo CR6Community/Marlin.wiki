@@ -1,30 +1,5 @@
 ***
 
-## Does it matter if I flash the touch screen or motherboard firmware first?
-
-No - you can flash in either order or you can flash both at once. You can also flash both at once, if you wish.
-Until you have flashed both motherboard and display to the same release, though, the system will not work correctly.
-
-***
-
-## I'm having trouble flashing the touch screen firmware / things aren't working / I'm seeing garbled or missing text
-
-Try reflashing your touch screen firmware. Read [the flashing instructions](https://github.com/CR6Community/CR-6-touchscreen/blob/extui/src/README.md) *carefully*. The DWIN stock touch screen is *very* picky when it comes to SD cards. Sorry, we nor Creality can't change this.
-
-***
-
-### The screen says "Bootloader May be Confused"
-
-![image](https://user-images.githubusercontent.com/36551518/162478581-03f59683-a397-4a41-8c1e-c13e0438b17e.png)
-
-If the motherboard does not communicate with the display while booting, and the display has been flashed with CF6.1, then this message screen may appear.
-Alternatively, you may see the progress bar fill-up, but then the process freezes.
-These events usually mean that the motherboard is having trouble reading the Master Boot Record or the firmware bin file on the SD card you are using to flash the motherboard. You may need to use a different SD card.
-
-NOTE: This problem has occured for users who successfully used the SD card to flash the display but then had trouble flashing the motherboard.  Intermittent cards sometimes work, sometimes don't...
-
-***
-
 ## After flashing the touch screen it only shows a black display
 
 Four possible causes of this issue have been identified by our users:
@@ -72,6 +47,32 @@ If you shorted the display to the frame while flashing, the blank screen _may_ b
 Because the DWIN touch screen uses SRAM, it takes a while for the error condition to clear.  Turn off the printer for 5 minutes or more and try re-flashing the display.
 
 ***
+
+## Does it matter if I flash the touch screen or motherboard firmware first?
+
+No - you can flash in either order or you can flash both at once. You can also flash both at once, if you wish.
+Until you have flashed both motherboard and display to the same release, though, the system will not work correctly.
+
+***
+
+## I'm having trouble flashing the touch screen firmware / things aren't working / I'm seeing garbled or missing text
+
+Try reflashing your touch screen firmware. Read [the flashing instructions](https://github.com/CR6Community/CR-6-touchscreen/blob/extui/src/README.md) *carefully*. The DWIN stock touch screen is *very* picky when it comes to SD cards. Sorry, we nor Creality can't change this.
+
+***
+
+### The screen says "Bootloader May be Confused"
+
+![image](https://user-images.githubusercontent.com/36551518/162478581-03f59683-a397-4a41-8c1e-c13e0438b17e.png)
+
+If the motherboard does not communicate with the display while booting, and the display has been flashed with CF6.1, then this message screen may appear.
+Alternatively, you may see the progress bar fill-up, but then the process freezes.
+These events usually mean that the motherboard is having trouble reading the Master Boot Record or the firmware bin file on the SD card you are using to flash the motherboard. You may need to use a different SD card.
+
+NOTE: This problem has occured for users who successfully used the SD card to flash the display but then had trouble flashing the motherboard.  Intermittent cards sometimes work, sometimes don't...
+
+***
+
 
 ## I cannot find the kernel upgrade files
 
