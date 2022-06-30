@@ -7,7 +7,10 @@ This happens when you flash DGUS2 v3.5 (e.g. by flashing the Touchscreen Firmwar
 If, instead, you flash the bundled Touchscreen firmware to a screen running DGUS2v4.5 (or higher) without the "kernel upgrade files", the screen will be blank.
 
 In either case, the problem and one solution are detailed in, "You may need the refactored DWIN_SET...", below.
+
 [This video](https://youtu.be/otaNJFLcuQ8) also explains the problem and demonstrates the solution.
+
+Alternatively, you can recalibrate the display to work with DGUS2v3.5, as shown at 19:40 in [this video.](https://youtu.be/0xwFGiyg4Z8?t=1180)
 
 ***
 
