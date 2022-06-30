@@ -8,7 +8,7 @@ If, instead, you flash the bundled Touchscreen firmware to a screen running DGUS
 
 In either case, the problem and one solution are detailed in, "You may need the refactored DWIN_SET...", below.
 
-[This video](https://youtu.be/otaNJFLcuQ8) also explains the problem and demonstrates the solution.
+[This video](https://youtu.be/otaNJFLcuQ8) also explains the problem and demonstrates how to find and flash the refactored Touchscreen firmware.
 
 Alternatively, you can recalibrate the display to work with DGUS2v3.5, as shown at 19:40 in [this video.](https://youtu.be/0xwFGiyg4Z8?t=1180)
 
