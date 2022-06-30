@@ -3,8 +3,9 @@
 We detailed why it is important, in [How To Flash Firmware to the CR6 printer](https://github.com/CR6Community/Marlin/wiki/How-To-Flash-Firmware-to-the-CR6-printer/).
 
 The easiest way to find the current DGUS2 version is to flash an EMPTY DWIN_SET folder to the display.
+We demonstrate the process in [this video](https://youtu.be/5u8kVhSlv5M)
 
-### Here's how:
+### Here's how it's done:
 1. Find a microSD card
 2. Partition the card per the Master Boot Record (MBR) standard (DOS mode on a MAC) (GUID Partition Table (GPT) will not work with the display.)
 3. Format the card to FAT32, with 4096 allocation unit (sector) size. (This requires a partition size of 16GB or less)
@@ -18,8 +19,6 @@ The easiest way to find the current DGUS2 version is to flash an EMPTY DWIN_SET 
 11. Either:
 * put the display case back together, if you need to take a time-out, or 
 * continue to the next steps, if you now intend to flash the Community Firmware.
-
-This video demonstrates the process: https://youtu.be/5u8kVhSlv5M
 
 Here is an example of a display which arrived from an online vendor, in a Creality box, with no documentation:
 ![image](https://user-images.githubusercontent.com/36551518/170391157-72e0e773-9b66-4cbc-a01b-555457d9bac2.png)
