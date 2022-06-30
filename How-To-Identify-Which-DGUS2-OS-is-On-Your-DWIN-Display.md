@@ -3,6 +3,7 @@
 We detailed why it is important, in [How To Flash Firmware to the CR6 printer](https://github.com/CR6Community/Marlin/wiki/How-To-Flash-Firmware-to-the-CR6-printer/).
 
 The easiest way to find the current DGUS2 version is to flash an EMPTY DWIN_SET folder to the display.
+
 We demonstrate the process in [this video](https://youtu.be/5u8kVhSlv5M)
 
 ### Here's how it's done:
