@@ -47,6 +47,12 @@ This video tutorial explains the issue and the solution: https://youtu.be/IdOybK
 Pull-check the sockets in the display connector, to be sure they are locked in-place.
 Take a close-up picture of the display connector header pins on the display PCB and zoom in to that, looking for any evidence of charring or discolouration.  Try lightly sanding those pins, then reconnect & test again for display operation.
 
+e.g.:
+https://cdn.discordapp.com/attachments/759605585246421035/941234783328026654/9E71DB4C-091B-4CB4-969E-C5F62D92A461.jpg
+
+![image](https://user-images.githubusercontent.com/36551518/191603053-1534116a-7f0a-481c-97a6-3ea58c3ec0dc.png)
+
+
 ***
 
 ### Check the display cable where it passes behind the drawer
