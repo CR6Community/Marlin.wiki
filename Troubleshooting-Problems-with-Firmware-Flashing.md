@@ -50,7 +50,7 @@ Take a close-up picture of the display connector header pins on the display PCB 
 e.g.:
 https://cdn.discordapp.com/attachments/759605585246421035/941234783328026654/9E71DB4C-091B-4CB4-969E-C5F62D92A461.jpg
 
-![image](https://user-images.githubusercontent.com/36551518/191603053-1534116a-7f0a-481c-97a6-3ea58c3ec0dc.png)
+![image](https://user-images.githubusercontent.com/36551518/191604647-980a5cc0-23b8-42f2-8bcf-c28e4a41f206.png)
 
 
 ***
