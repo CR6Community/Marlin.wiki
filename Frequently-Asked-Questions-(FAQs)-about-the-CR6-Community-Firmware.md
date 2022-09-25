@@ -43,7 +43,11 @@ A previous release of the community firmware was (incorrectly) tolerant of the o
 * On the 4.5.2 board, it should be connected to J1.
 * On the v4.5.3 board it should be connected to port J2. 
 * On the 1.1 ERA board, it should be connected to J705.
+* On the BTT SKR board, it is connected to the Z-Stop connector.
 
+NOTE: On the BTT SKR board, the red led in the Optical Sensor does not illuminate (only being fed 3.3vdc) but the sensor still works.  If you want the red led to also work, you can move the power pin over to 5vdc on the RGB connector, like this:
+
+![Optical5vdcConnection](https://user-images.githubusercontent.com/36551518/192143211-c0f0c836-67a5-4214-99c3-45bc001a3be3.JPG)
 
 ***
 ## I have a BTT SKR CR6 board. How do I activate Neopixels?
