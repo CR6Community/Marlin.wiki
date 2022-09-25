@@ -13,7 +13,7 @@
 
 And this is the BTT SKR CR6 motherboard, in case you have none of the above...
 
-![image](https://user-images.githubusercontent.com/36551518/169708030-00480f84-a3f3-4a87-9c2e-c570f3c176fb.png)
+![BTTskrCR6](https://user-images.githubusercontent.com/36551518/192142774-d5500af4-7ef0-41ef-8e0e-2436ed213f85.jpg)
 
 ***
 
