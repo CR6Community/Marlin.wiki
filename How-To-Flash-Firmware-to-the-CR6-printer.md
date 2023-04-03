@@ -24,7 +24,10 @@ You probably know this one - CR6 is available in two models:
 
 Yes, you probably have to open the control board case to inspect the board for this one.
 
-See this page for more details: [How To Identify the Motherboard in your CR6 Printer](https://github.com/CR6Community/Marlin/wiki/How-To-Identify-the-Motherboard-in-your-CR6-Printer)
+See this page for more details: [How To Identify the Motherboard in your CR6 Printer](https://github.com/CR6Community/Marlin/wiki/How-To-Identify-the-Motherboard-in-your-CR6-Printer)  
+  
+  
+_(NOTE: If you decide to just guess which board is probably in there, and you guess wrong, you may plough the nozzle into the bed when you home, your heaters will not work, and the part cooling fan will not work. Your call.)_ 
 
 ## If you have installed a BTT TFT display
 You can skip the following sections talking about DWIN displays - they do not apply to you.
@@ -46,20 +49,9 @@ Much easier all-around to just figure out what you are modifying, before you sta
 
 ### Here is [How To Identify Which DGUS2 OS is On Your DWIN Display](https://github.com/CR6Community/Marlin/wiki/How-To-Identify-Which-DGUS2-OS-is-On-Your-DWIN-Display/)
 
-## If your display is flashed with DGUS2 v4.5 or higher
+Go there, now, and come back here when you know which DWIN_SET (and DGUS2 files, if applicable) to flash to your display.
 
-DO NOT install the Touchscreen firmware bundled with the Community Firmware .zip file.
-Download instead the REFACTORED Touchscreen firmware from the [CR6Community/CR-6-touchscreen Repository](https://github.com/CR6Community/CR-6-touchscreen), and follow those README instructions precisely.
-
-NOTE: If you "did the guy-thing" and flashed your v4.5 system with v3.5 before reading this guide, the README with the REFACTORED firmware will guide you on how to flash back to v4.5. 
-
-## If your display is flashed with DGUS2 v3.6, v3.7, v3.8, v3.9, v4.0, v4.1, v4.2 v4.3 or v4.4
-
-You can safely install the Touchscreen firmware in the applicable Community Firmware .zip file, BUT you should first try doing so **without** installing the kernel upgrade files.  We expect it to work, and it will save you looking for the DGUS2 bin files later, if you decide to revert to the stock firmware. **BUT: If it does NOT work, use the REFACTORED Touchscreen firmware instead!** (See previous section)
-
-## If your display is flashed with DGUS2 v3.5 or less
-
-You can safely follow the readme instructions bundled with the Touchscreen firmware in the applicable Community Firmware .zip file.
+**NOTE: If you "did the guy-thing" and flashed your v4.5 system with v3.5 before reading this guide, you are now going to have to either recalibrate your display or flash back the DGUS2 for which your display touchscreen is currently calibrated.  The README with the REFACTORED firmware will guide you on how to flash back to DGUS2v4.5 or 3.5, as applicable.** [This video](https://youtu.be/0xwFGiyg4Z8) may help.
 
 # Look for the latest pre-compiled firmware specifically configured for your variant in the Releases section of the Community/Marlin repository
 
@@ -75,8 +67,57 @@ If you have a modified printer that needs an unsupported configuration, you will
 
 # Now follow the README instructions bundled in with the applicable .zip file
 
-BUT remember that those files were released BEFORE Creality changed the game by flashing DGUS2 v4.5 or higher, to their displays, so
-REMEMBER to follow the applicable instructions above, based on which DGUS2 you have on yours!
+BUT **remember that those files were released BEFORE Creality changed the game by flashing DGUS2 v4.5 or higher to their displays, so they call for you to copy and flash the DGUS2 Kernel Upgrade files as part of the flashing process. NOW we and you know better! SO:**
+
+## First, install the motherboard firmware
+Follow the README instructions bundled with the motherboard firmware.
+Once flashed, the display will no longer boot to a menu screen until you also flash the matching DWIN_SET as instructed below.
+DO NOT just start installing the display firmware bundled into the motherboard zip file!
+
+## Follow the applicable instructions HERE based on which DGUS2 you have on yours, when you get to flashing the Display Firmware!:
+**NOTE: In each case, how to "flash..." is detailed in a README file bundled with the applicable firmware.**
+Detailed instructions for how to flash the latest Re-Factored DWIN_SET are also posted to the default CR-6-Touchscreen repo website, at [https://cr6community-support-team.gitbook.io/cr6comm-touchscreen-refactored-firmware-docs/introduction/welcome](https://cr6community-support-team.gitbook.io/cr6comm-touchscreen-refactored-firmware-docs/introduction/welcome).  Unlike the README files bundled into the zip files, the GitBook version (and this Wiki) can be updated and corrected, as we learn from your feedback what makes sense to you and what doesn't. 
+
+### If your current DGUS2 version is 4.5 or higher
+**The DWIN touchscreen hardware calibration when running DGUS2v4.5 and higher is DIFFERENT from the calibration required to run DGUS2v3.5.**  
+_**THIS is why it really matters** to figure out which version is on your system before you start flashing DWIN_SET or DGUS kernel upgrade files._  
+  
+**DO NOT flash any other DGUS2 Kernel files to your display.**  
+  
+We recommend that you now proceed to flash the Black/Grey/Red-themed Re-Factored DWIN_SET v1.1 bundled into [Re-Factored.DWIN_SET.Version1.1.2.zip](https://github.com/CR6Community/CR-6-touchscreen/releases/download/Re-Factored_v1.1/Re-Factored.DWIN_SET.Version1.1.2.zip) on [the CR6CommunityFirmware/CR-6-Touchscreen repo](https://github.com/CR6Community/CR-6-touchscreen/releases/tag/Re-Factored_v1.1)  Follow the README instructions bundled with the firmware or [follow the new online documentation here on GitBook.](https://cr6community-support-team.gitbook.io/cr6comm-touchscreen-refactored-firmware-docs/introduction/welcome)
+  
+Alternatively, you can proceed to flash the (Cyan-Themed) Re-Factored DWIN_SET v1 bundled into [_CR-6_new-hardware-revision-touchscreen-firmware61F_220622_v1.zip](https://github.com/CR6Community/Marlin/releases/download/v2.0.8.1-cr6-community-release-6.1/_CR-6_new-hardware-revision-touchscreen-firmware61F_220622_v1.zip) on [the CR6CommunityFirmware/Marlin repo] Follow the README instructions bundled with the firmware.  
+(https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1)(However, the cyan screens are not to everyone's taste and some users are bothered by the visible jpeg artifacts.)  
+
+### If your current DGUS2 version is 3.5
+**You already have the recommended version of DGUS2 on your system. We recommend that you DO NOT flash any other DGUS2 files to your display.**  
+  
+You can now proceed to flash any ONE of these DWIN_SET variants to your display:  
+- The original CF6.1 DWIN_SET bundled into CR-6-touchscreen-2021-06-04.zip  Follow the README instructions bundled with the firmware.
+OR  
+- The (Cyan-Themed) Re-Factored DWIN_SET v1 bundled into [_CR-6_new-hardware-revision-touchscreen-firmware61F_220622_v1.zip](https://github.com/CR6Community/Marlin/releases/download/v2.0.8.1-cr6-community-release-6.1/_CR-6_new-hardware-revision-touchscreen-firmware61F_220622_v1.zip) on [the CR6CommunityFirmware/Marlin repo](https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1)(Caution - the cyan screens are not to everyone's taste and some are bothered by the visible jpeg artifacts.)  Follow the README instructions bundled with the firmware.
+OR  
+- The Black/Grey/Red-themed Re-Factored DWIN_SET v1.1 bundled into [Re-Factored.DWIN_SET.Version1.1.2.zip](https://github.com/CR6Community/CR-6-touchscreen/releases/download/Re-Factored_v1.1/Re-Factored.DWIN_SET.Version1.1.2.zip) on [the CR6CommunityFirmware/CR-6-Touchscreen repo](https://github.com/CR6Community/CR-6-touchscreen/releases/tag/Re-Factored_v1.1) Follow the README instructions bundled with the firmware or [follow the new online documentation here on GitBook.](https://cr6community-support-team.gitbook.io/cr6comm-touchscreen-refactored-firmware-docs/introduction/welcome)
+
+CAUTION: If you are installing this firmware on a CR6-MAX printer, the animation sequence on the Automatic Bed Leveling screen is less "elegant" in the Re-Factored firmware than in the original.  
+- The original DWIN_SET displays a dot as the probe samples bed mesh points between the displayed mesh values.
+- The Re-Factored version does not.
+
+On the other hand, the Re-Factored version adds a "Leveling Settings" button to the SetUp menu AND adds a display of the last-reported thermistor values to the thermal error shutdown warning screens, in an effort to help you determine whether the problem lies with the nozzle or the bed.
+
+We detail HOW to flash your display in: [How To Flash Firmware to the CR6 printer](https://github.com/CR6Community/Marlin/wiki/How-To-Flash-Firmware-to-the-CR6-printer/).  
+
+### If your current DGUS2 version is between 3.6 and 4.4 (including 3.6 and 4.4)
+**We recommend that you DO NOT flash any other DGUS2 files to your display.**  This will preserve your ability to flash back to the Creality stock firmware, without having to locate a copy of the particular DGUS2 kernel files for reverting your system. If, instead, you flash DGUS2v3.5 to your system (e.g. so that you can flash the original CF6.1 DWIN_SET) you will not be able to revert to the more recent DGUS2 if you subsequently decide to revert to stock.  We do not know whether Creality are using any of the DGUS2 features to support the stock DWIN_SET. You may not want to take that chance...
+
+We recommend that you now proceed to flash the Black/Grey/Red-themed Re-Factored DWIN_SET v1.1 bundled into [Re-Factored.DWIN_SET.Version1.1.2.zip](https://github.com/CR6Community/CR-6-touchscreen/releases/download/Re-Factored_v1.1/Re-Factored.DWIN_SET.Version1.1.2.zip) on [the CR6CommunityFirmware/CR-6-Touchscreen repo](https://github.com/CR6Community/CR-6-touchscreen/releases/tag/Re-Factored_v1.1)   Follow the README instructions bundled with the firmware or [follow the new online documentation here on GitBook.](https://cr6community-support-team.gitbook.io/cr6comm-touchscreen-refactored-firmware-docs/introduction/welcome)
+
+### If your current DGUS2 version is less than 3.5
+*We recommend that you flash the DGUS2 v3.5 kernel upgrade files to your display.*  
+You will find these files in the file CR-6-touchscreen-2021-06-04.zip, which is in turn zipped inside the firmware.zip file that you downloaded for your motherboard from the CR6CommunityFirmware/Marlin repo. (CR-6-touchscreen-2021-06-04.zip has the same contents, regardless of the motherboard version.)  
+
+You can then flash any ONE of the DWIN_SET variants itemized in the section, "If your current DGUS2 version is 3.5", above.
+  
 
 # HELP! - Flashing did not work!
 
