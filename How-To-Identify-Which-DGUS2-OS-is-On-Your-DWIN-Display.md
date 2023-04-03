@@ -21,9 +21,12 @@ We demonstrate the process in [this video](https://youtu.be/5u8kVhSlv5M)
 * put the display case back together, if you need to take a time-out, or 
 * continue to the next steps, if you now intend to flash the Community Firmware.
 
-Here is an example of a display which arrived from an online vendor, in a Creality box, with no documentation:
-![image](https://user-images.githubusercontent.com/36551518/170391157-72e0e773-9b66-4cbc-a01b-555457d9bac2.png)
-DGUS2 v1.4 happens to be the version of DGUS that was installed on the Kickstarter printers.  It is quite out of date, now, but it is still bundled in with the 17 May 2020 (Kickstarter) firmware on [the Creality Google Drive.](https://drive.google.com/drive/folders/10-Np-x-ZU_1rkUA9M2IH99KnLTq3AZGd).
+### EXAMPLE:
+Here is an example of a replacement display which arrived from an online vendor, in a Creality box, with no documentation:  
+  
+<img src="https://user-images.githubusercontent.com/36551518/229612057-d7a48e1f-7fd4-4a66-9c2b-45bb6e7400aa.png" width="300">
+    
+DGUS2 v1.4 happens to be the version of DGUS that was installed on the Kickstarter printers.  It is quite out of date, now, but it is still bundled in with the 17 May 2020 (Kickstarter) firmware on [the Creality Google Drive.](https://drive.google.com/drive/folders/10-Np-x-ZU_1rkUA9M2IH99KnLTq3AZGd).  
 It is also available in the September 2020 v1.0.2 firmware downloadable from [https://forums.creality3dofficial.com/download/cr-series/cr-6-se/](https://forums.creality3dofficial.com/download/cr-series/cr-6-se/) 
 
 
