@@ -1,5 +1,5 @@
 ## The Creality CR6-SE Downloads page is here:
-Creality post their firmware downloads for the CR6 printer at this site: [at this site: ](https://www.creality.com/pages/download-cr-6-se)
+Creality post their firmware downloads for the CR6-SE printer at this site: [at this site: ](https://www.creality.com/pages/download-cr-6-se)
 
 ### If you have a 4.5.2 motherboard:
 The most recent Creality stock firmware for the 4.5.2 board was released on 28 Jan 2021.  
@@ -25,7 +25,17 @@ If your motherboard is actually a Creality 4.5.3 or 1.1.0.3 motherboard, the mos
 
 Instead, you should download and unzip [the 28 Nov 2022 release (2.1.0.9)](https://img.staticdj.com/ab244e3ca6d45078d3f4d64c029ef898.zip), and:
 1. Navigate to CR-6 SEHW4.5.3SW2.0.1.9_20220516\
-2. Flash the firmware bin file CR-6 SEHW4.5.3SW2.0.1.920220507.bin to the motherboard.
+2. Flash the firmware bin file CR-6 SEHW4.5.3SW2.0.1.920220507.bin to the motherboard. (Remember to rename the file, if you need to flash it more than once.)
 3. Observe whether the serial number underneath the bar code on the display PCB T5L heatsink is higher or lower than 220106.
 4. If the serial number is lower, flash the DWIN_SET from DWINOLD to your display.
     If the serial number is higher than (or equal to) 20220106, then flash the DWIN_SET from DWIN20220106 to your display.
+
+## The Creality CR6-MAX Downloads page is here:
+Creality post their firmware downloads for the CR6-SE printer at this site: [at this site: ](https://www.creality.com/pages/download-cr-6-max)
+
+NOTE: There is only one version (2.0.2.1) of stock firmware in the most recent download.
+
+1. Download and unzip the following file: [CR-6 MaxHW4.5.3SW2.0.1.2_20220622](https://img.staticdj.com/541f60777fb7cd8375e79d2d2b1201df.zip?spm=..page_1996169.download_support_2.1), dated 28 November 2022.
+2. Navigate to CR-6 MaxHW4.5.3SW2.0.1.2_20220622\
+3. Flash the file CR-6 MaxMarlin2.0.6V4.5.3V2.0.1.2.bin to the motherboard. (Remember to rename the file, if you need to flash it more than once.)
+4. Flash the DWIN_SET folder and contents to your display.
