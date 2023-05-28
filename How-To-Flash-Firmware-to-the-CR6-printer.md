@@ -135,13 +135,6 @@ Hopefully, the troubleshooting FAQs on this page will help you figure out what h
 
 Well, as they say, "We are sorry to see you "go"."
 
-Frankly, the Community Firmware Developers can not ensure that you have a path back to stock, if/when Creality flash their printers with files that they do not release on their own support website...
+To the best of our knowledge, the instructions on [this FAQ page](https://github.com/CR6Community/Marlin/wiki/How-To-Flash-the-Stock-Firmware-Back-to-the-CR6-printer) will enable you to revert your CR6-SE or CR6-MAX to the Creality stock firmware.  
 
-Creality does not include any DGUS2 kernel files in their distributions, but we have feedback from users that suggests this version of Creality stock firmware does run on the CR6 after flashing the printer with CF6.1-Final and the v3.5 kernel upgrade files:
-
-https://img.staticdj.com/0169cd61ccd233c7ba9c501dec15228b.zip
-
-CAUTION: There are multiple versions of firmware in that zip file 
-
-The pair marked "9-language" version 2.1.0.8 have been confirmed to work with DGUS2v3.5 and a 4.5.3/1.1.0.3 motherboard. (ignore the .7z file in that folder.)
-![image](https://user-images.githubusercontent.com/36551518/166966277-8df3cd09-08cb-4ff0-b1bc-81842e9f9d0d.png)
+Please let us know on the Discord #firmware-flashing channel, if you have any problems when following those instructions.
