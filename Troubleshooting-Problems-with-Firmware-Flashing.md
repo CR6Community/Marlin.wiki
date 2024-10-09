@@ -1,5 +1,15 @@
 ***
 
+## My screen looks like this picture after flashing it ##
+
+![image](https://github.com/user-attachments/assets/62523673-0825-4ff9-9272-e5f7756c5ebd)
+
+If you prepared the screen-flashing SD card with a MAC, the MAC OS may have modified the .CFG file.  Your blue screen probably also shows 000 CFG files loaded and 000 BIN files loaded.
+
+Recommended fix:  Flash this image file to an SD card of 8Gb or 16Gb, using a utility like BalenaEtcher.
+
+***
+
 ## After flashing the screen, I can see the main menu screen, but I can't get the buttons to work!
 
 This happens when you flash DGUS2 v3.5 (e.g. by flashing the Touchscreen Firmware + kernel upgrade files bundled with CF6.1) to a display that was calibrated to work with DGUS2 v4.5 or higher.
