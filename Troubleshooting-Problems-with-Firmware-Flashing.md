@@ -6,7 +6,7 @@
 
 If you prepared the screen-flashing SD card with a MAC, the MAC OS may have modified the .CFG file.  Your blue screen probably also shows 000 CFG files loaded and 000 BIN files loaded.
 
-Recommended fix:  Flash [this image file](https://discord.com/channels/759603746270609428/759605585246421035/1293662899205832765) to an SD card of 8Gb or 16Gb, using a utility like BalenaEtcher and flash the screen from that card.
+Recommended fix:  Flash [this image file](https://discord.com/channels/759603746270609428/759605585246421035/1293662899205832765) to an SD card of 8Gb, 16Gb or 32Gb, using a utility like BalenaEtcher and flash the screen from that card.
 
 ***
 
