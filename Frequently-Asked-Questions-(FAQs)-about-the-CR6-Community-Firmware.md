@@ -101,3 +101,11 @@ You can also try `CF[version]-cr6-se-v4.5.2-mb-no-watchdog-[date].zip` firmware,
 ## I would like to customize the Community Firmware configuration for my printer - How do I compile my own version?
 
 Our Dev @Sebazzz posted this online guide in his blog: https://damsteen.nl/blog/2021/01/08/how-to-compile-cr6community-marlin-with-vscode-platformio
+
+Please note, that due to subsequent changes made to Visual Studio Code and Platformio:
+
+In the section, "Download source code package", we strongly recommend that you ONLY follow option 2; "Download the Source.zip file from the latest release", which is Release 6.1, except that the files marlin.py and platformio.ini both require changes which have already been incorporated into the files on the CODE page.  To avoid having to repeat those modifications, we therefore recommend that you download these two files and use them to replace the ones unpacked from Source.zip:
+* [platformio.ini](https://github.com/CR6Community/Marlin/blob/v2.0.8.1-cr6-community-release-6.1/platformio.ini)
+* [marlin.py]{https://github.com/CR6Community/Marlin/blob/v2.0.8.1-cr6-community-release-6.1/buildroot/share/PlatformIO/scripts/marlin.py}
+
+
