@@ -109,6 +109,6 @@ In the section, "Download source code package", we strongly recommend that you O
 
 To avoid having to repeat the required modifications to platformio.ini and marlin.py, we recommend that you do download these two specific files and that you use them to replace (overwrite) the older versions of those two files, unpacked from Source.zip:
 * [\platformio.ini](https://github.com/CR6Community/Marlin/blob/v2.0.8.1-cr6-community-release-6.1/platformio.ini)
-* [\buildroot\share\PlatformIO\scripts\marlin.py](https://github.com/CR6Community/Marlin/blob/v2.0.8.1-cr6-community-release-6.1/buildroot/share/PlatformIO/scripts/marlin.py}
+* [\buildroot\share\PlatformIO\scripts\marlin.py](https://github.com/CR6Community/Marlin/blob/v2.0.8.1-cr6-community-release-6.1/buildroot/share/PlatformIO/scripts/marlin.py)
 
 
