@@ -102,7 +102,8 @@ You can also try `CF[version]-cr6-se-v4.5.2-mb-no-watchdog-[date].zip` firmware,
 
 Our Dev @Sebazzz posted this online guide in his blog: https://damsteen.nl/blog/2021/01/08/how-to-compile-cr6community-marlin-with-vscode-platformio
 
-Please note, that due to subsequent changes made to Visual Studio Code and Platformio:
+
+**Please note**, that due to changes made to both Visual Studio Code and Platformio since that blog was posted:
 
 In the section, "Download source code package", we strongly recommend that you ONLY follow option 2; "Download the Source.zip file from the latest release", which is Release 6.1, except that the files marlin.py and platformio.ini both require changes which have already been incorporated into the files on the CODE page.  
 
