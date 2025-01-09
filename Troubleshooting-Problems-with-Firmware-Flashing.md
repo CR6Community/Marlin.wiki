@@ -108,6 +108,8 @@ NOTE: This problem has occured for users who successfully used the SD card to fl
 
 ## I cannot find the kernel upgrade files
 
+NOTE:  These instructions do NOT apply if you are flashing the Refactored Firmware!
+
 ![image](https://user-images.githubusercontent.com/36551518/162477264-1bab4256-917f-46b8-ad6e-857cfe92c47b.png)
 
 ![image](https://user-images.githubusercontent.com/36551518/162472235-4d4bab85-ba4b-43b8-9def-0c7a00c0dc10.png)
