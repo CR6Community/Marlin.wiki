@@ -4,9 +4,12 @@
 
 ![image](https://github.com/user-attachments/assets/62523673-0825-4ff9-9272-e5f7756c5ebd)
 
-If you prepared the screen-flashing SD card with a MAC, the MAC OS may have modified the .CFG file.  Your blue screen probably also shows 000 CFG files loaded and 000 BIN files loaded.
+If you prepared the screen-flashing SD card with a MAC, the MAC OS may have modified the .CFG file, when you copy/pasted it.  Your blue screen probably also shows 000 CFG files loaded and 000 BIN files loaded.
 
-Recommended fix:  Flash [this image file](https://discord.com/channels/759603746270609428/759605585246421035/1293662899205832765) to an SD card of 8Gb, 16Gb or 32Gb, using a utility like BalenaEtcher and flash the screen from that card.
+[Please follow these instructions very carefully, when preparing your SDCard on a MAC](https://cr6community-support-team.gitbook.io/cr6comm-touchscreen-refactored-firmware-docs/installation-guidelines/detailed-sd-card-formatting-instructions#mac-users)
+
+
+If all else fails, use a utility like [balenaEtcher](https://etcher.balena.io/) to [flash this image file](https://discord.com/channels/759603746270609428/759605585246421035/1293662899205832765) to an SD card of 8Gb, 16Gb or 32Gb and flash the screen from that card.
 
 ***
 
