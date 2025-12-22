@@ -1,6 +1,9 @@
 ## The Creality CR6-SE Downloads page is here:
 Creality post their firmware downloads for the CR6-SE printer at this site: [at this site: ](https://www.creality.com/pages/download-cr-6-se)
 
+UPDATE: It looks like Creality have taken down their stock firmware files, since we wrote this page.
+You can try [version 6.2 of the Community Firmware](https://github.com/Thinkersbluff/CR6Community-Marlin_TB/releases/tag/main-release) instead, or move to [Klipper](https://github.com/Thinkersbluff/DGUS-Reloaded_for_CR6-Klipper_Component), or Octoprint…
+
 ### If you have a 4.5.2 motherboard:
 The most recent Creality stock firmware for the 4.5.2 board was released on 28 Jan 2021.  
 
