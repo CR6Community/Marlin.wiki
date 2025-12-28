@@ -1,5 +1,5 @@
 ## The Creality CR6-SE Downloads page is here:
-UPDATED 28 Dec 2025:  Creality now post their firmware downloads for the CR6-SE printer at this site: [at this site: ](https://www.crealitycloud.com/downloads/firmware/cr-series/cr-6-se)
+UPDATED 28 Dec 2025:  Creality now post their firmware downloads for the CR6-SE printer [at this site: ](https://www.crealitycloud.com/downloads/firmware/cr-series/cr-6-se)
 
 The instructions below referenced an earlier site, from which Creality has since removed their files. :(
 
