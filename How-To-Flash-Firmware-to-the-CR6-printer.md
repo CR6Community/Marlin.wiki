@@ -38,7 +38,7 @@ The Community Firmware developers maintain a limited set of basic Community Firm
 <img width="1301" height="570" alt="image" src="https://github.com/user-attachments/assets/8f4edc04-87f3-4678-8d97-f963a4c4910e" />
 
 
-**If you have a modified printer that needs an unsupported configuration, you will need instead to learn how to compile your own firmware.**
+**If you have a modified printer that needs an unsupported configuration, you will need instead to learn how to compile your own firmware.**  
 NOTE: Download and unpack the Compilable_Source.zip file, if you decide to "roll your own" version of the motherboard firmware. 
 Copy/Paste the two files in the 2-configs folder into the Marlin folder, and edit the platformio.ini file, to point to the correct board settings in Marlin.
 
