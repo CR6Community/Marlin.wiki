@@ -35,11 +35,12 @@ _(NOTE: If you decide to just guess which board is probably in there, and you gu
 The Marlin software on which the CF is based requires that some configuration "switches" be set before compiling the firmware.
 The Community Firmware developers maintain a limited set of basic Community Firmware configurations in the Releases section of the repository. 
 
-![image](https://user-images.githubusercontent.com/36551518/170330793-459bf134-32b4-4a74-956a-c41d5ad5a6b5.png)
-![image](https://user-images.githubusercontent.com/36551518/170330896-b65927cf-9235-48c1-ba16-4157d1025c74.png)
+<img width="1301" height="570" alt="image" src="https://github.com/user-attachments/assets/8f4edc04-87f3-4678-8d97-f963a4c4910e" />
 
 
-If you have a modified printer that needs an unsupported configuration, you will need instead to learn how to compile your own firmware.
+**If you have a modified printer that needs an unsupported configuration, you will need instead to learn how to compile your own firmware.**
+NOTE: Download and unpack the Compilable_Source.zip file, if you decide to "roll your own" version of the motherboard firmware. 
+Copy/Paste the two files in the 2-configs folder into the Marlin folder, and edit the platformio.ini file, to point to the correct board settings in Marlin.
 
 
 # Now install the Firmwares bundled into the applicable .zip file
