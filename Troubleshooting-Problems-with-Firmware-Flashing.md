@@ -31,16 +31,16 @@ Alternatively, you can recalibrate the display to work with DGUS2v3.5, as shown 
 
 Four possible causes of this issue have been identified by our users:
 
-1. The display was not running DGUS2 v3.5, after they flashed it
+1. The display was not running DGUS2 v3.5, after they flashed it (Only happened before we took that display firmware option down)
 2. There was a loose socket in the display connector and a burned pin on the display PCB
 3. There was a pinched broken wire in the display harness
 4. The display was shorted to the frame, during the flashing process
 
 ***
 
-### You may need the refactored DWIN_SET...
+### This is why we released a refactored DWIN_SET...
 
-The CF6.1 display firmware bundled with the motherboard firmware only runs on DGUS2 v3.5. 
+The CF6.1 display firmware originally bundled with the motherboard firmware only ran DGUS2 v3.5. 
 
 In June 2021, when CF6.1 was released, all CR6 printers were understood to be sold flashed and calibrated with DGUS2 v3.5 or less. The Touchscreen firmware was therefore bundled with a "kernel upgrade" folder containing three BIN files which ensured that the display OS was v3.5 when the firmware was installed.
 
@@ -49,9 +49,8 @@ Then we learned that:
    1. Installing the DWIN_SET on DGUS2 v4.5 (i.e. not flashing the kernel upgrade files) resulted in a blank screen (clearly backlit, but no menu displayed.)
    2. Installing DGUS2 v3.5 on those displays caused problems because the v4.5 calibration was not compatible with the v3.5 OS. Users found that pressing the menu buttons did not activate the buttons.  The screen was touch-sensitive, but the printer menu was non-functional.
 
-To resolve this problem, we have now published a refactored version of DWIN_SET and revised instructions.  The refactored version will run on all versions of DGUS2 v2.0 or higher, so no kernel upgrade files are required.
-
-This video tutorial explains the issue and the solution: https://youtu.be/IdOybKu1nn8
+To resolve this problem, we have now replaced that display firmware with a refactored version of DWIN_SET and revised instructions.  
+The refactored version will run on all versions of DGUS2, so no kernel upgrade files are required or supplied.
 
 ***
 
@@ -104,25 +103,16 @@ If the motherboard does not communicate with the display while booting, and the 
 Alternatively, you may see the progress bar fill-up, but then the process freezes.
 These events usually mean that the motherboard is having trouble reading the Master Boot Record or the firmware bin file on the SD card you are using to flash the motherboard. You may need to use a different SD card.
 
-NOTE: This problem has occured for users who successfully used the SD card to flash the display but then had trouble flashing the motherboard.  Intermittent cards sometimes work, sometimes don't...
+NOTE: This problem has occured for users who successfully used the same SD card to flash the display but then had trouble flashing the motherboard.  Intermittent cards sometimes work, sometimes don't...
 
 ***
 
 
 ## I cannot find the kernel upgrade files
 
-NOTE:  These instructions do NOT apply if you are flashing the Refactored Firmware!
-
-![image](https://user-images.githubusercontent.com/36551518/162477264-1bab4256-917f-46b8-ad6e-857cfe92c47b.png)
-
-![image](https://user-images.githubusercontent.com/36551518/162472235-4d4bab85-ba4b-43b8-9def-0c7a00c0dc10.png)
-
-Make sure that the name of the .zip file you are using starts with: "CF6.1 - Final..."  If it doesn't, then you are looking in the wrong file.  Go here [https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1](https://github.com/CR6Community/Marlin/releases/tag/v2.0.8.1-cr6-community-release-6.1), scroll to the bottom, and download the correct file.
+We have removed the kernel upgrade files from the CF6.1.2 distribution.
+They are no longer required.
 
 ***
-
-## I followed one of the flashing reference videos and they don't copy any kernel upgrade files...
-
-Be aware that the videos we posted may have been recorded before version 6.1 Final was released.  As of version 6.1, flashing the kernel files to the display is NOT OPTIONAL, even if the folks in those videos don't do it.  
 
 [This video tutorial series](https://www.youtube.com/watch?v=Q6738aiEKkU&list=PLfDSKnF0RNcYDkxM5mYtyuvlTfMAMD-Nr) shows the correct way to find, copy and flash CF6.1-Final to your printer.
