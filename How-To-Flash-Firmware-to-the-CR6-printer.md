@@ -67,33 +67,36 @@ If you are using MACOS (and possibly Linux), you can download and use Balena Etc
 
 CAUTION: If you are installing this firmware on a CR6-MAX printer, the animation sequence on the Automatic Bed Leveling screen is less "elegant" in the Re-Factored firmware than in the original design.  
 - The original DWIN_SET displayed a dot as the probe samples bed mesh points between the displayed mesh values.
-- The Re-Factored version does not.
+- The Refactored version does not.
 
-On the other hand, the Re-Factored version adds a "Leveling Settings" button to the SetUp menu AND adds a display of the last-reported thermistor values to the thermal error shutdown warning screens, in an effort to help you determine whether the problem lies with the nozzle or the bed. 
+On the other hand, the Refactored version adds a "Leveling Settings" button to the SetUp menu AND adds a display of the last-reported thermistor values to the thermal error shutdown warning screens, in an effort to help you determine whether the problem lies with the nozzle or the bed. 
+
 
 ## Why is the Display Firmware called "Refactored"?
 
-This Wiki page used to contain a lot more detail about:
-- finding out which version of DGUS2 is installed on your display before you start flashing
-- choosing between two different versions of the display firmware based on the DGUS2 version
-- instructions for recognizing when you had flashed the wrong version and how to recover
+This Wiki page used to contain a lot more detail about:  
+- finding out which version of DGUS2 is installed on your display before you start flashing  
+- choosing between two different versions of the display firmware based on the DGUS2 version  
+- instructions for recognizing when you had flashed the wrong version and how to recover  
 
-The original display firmware ONLY ran on DGUS2v3.5.
+The original display firmware ONLY ran on DGUS2v3.5.  
 
-It was distributed with the DGUS2 v3.5 OS kernel file and the flashing instructions said to be sure to flash that kernel to the display.
-Then, around Dec21/Jan22, we started hearing from new Community members who followed those bundled instructions and suddenly had blank display screens.
-Research later revealed that Creality had started shipping displays with DGUS2 versions higher than 3.5 and that the firmware was not loading/running on those displays.
+It was distributed with the DGUS2 v3.5 OS kernel file and the flashing instructions said to be sure to flash that kernel to the display.  
+Then, around Dec21/Jan22, we started hearing from new Community members who followed those bundled instructions and suddenly had blank display screens.  
+Research later revealed that Creality had started shipping displays with DGUS2 versions higher than 3.5 and that the firmware was not loading/running on those displays.  
 
-That was when we Refactored the display firmware, in a different version of the DGUSTools app, producing a version of display firmware that now runs on all versions of DGUS2 OS.  We named this new version "the Refactored Display Firmware" to distinguish it from the original bundled 3.5-only version, which was still being distributed with the CF6.1 motherboard firmware, together with those same - now problematic - flashing instructions.
+That was when we Refactored the display firmware, in a different version of the DGUSTools app, producing a version of display firmware that now runs on all versions of DGUS2 OS.  We named this new version "the Refactored Display Firmware" to distinguish it from the original bundled 3.5-only version, which was still being distributed with the CF6.1 motherboard firmware, together with those same - now problematic - flashing instructions.  
 
-Our first approach then was to continue offering two versions of the display firmware, but to add a lot of cautionary notes and guidelines to help steer users away from using the wrong version.  With that approach, we also then needed to provide additional guidance and resources to help folks realize when they installed the wrong combination and how to recover.  It turned-out that although the Refactored firmware did indeed run on all DGUS2OS versions, displays that ran DGUS2v4.5 or higher were now also having their touch screens calibrated differently from previous versions.  That resulted in users finding that flashing the CF6.1 display firmware resulted in a screen with buttons that did not respond to touch.  We responded with more guidance about how to recalibrate touch screens and how to flash back and forth between DGUS2 OS versions.f
+Our first approach then was to continue offering two versions of the display firmware, but to add a lot of cautionary notes and guidelines to help steer users away from using the wrong version.  With that approach, we also then needed to provide additional guidance and resources to help folks realize when they installed the wrong combination and how to recover.  It turned-out that although the Refactored firmware did indeed run on all DGUS2OS versions, displays that ran DGUS2v4.5 or higher were now also having their touch screens calibrated differently from previous versions.  That resulted in users finding that flashing the CF6.1 display firmware resulted in a screen with buttons that did not respond to touch.  We responded with more guidance about how to recalibrate touch screens and how to flash back and forth between DGUS2 OS versions.  
 
-In short, things got exponentially more complicated.
+In short, things got exponentially more complicated.  
 
-In Dec 2024, we removed the original display firmware from the zip files.
+In Dec 2024, we removed the original display firmware from the zip files.  
+In Sept 2026, we have bundled the Refactored display firmware into the zip files.
 
 The name "Refactored" remains, for historical continuity with long-time members.
 Someday, we may not need to retain that term, either, but for now... Now you know.
+
 
 # HELP! - Flashing did not work!
 
@@ -106,6 +109,7 @@ Sectors do go bad, bootloader routines are "touchy", motherboards may work with 
 If all else fails, try deep-formatting the card or simply use a different one.
 
 Hopefully, the troubleshooting FAQs on this page will help you figure out what happened and how to recover: [FAQs](https://github.com/CR6Community/Marlin/wiki/Frequently-Asked-Questions-(FAQs)-about-the-CR6-Community-Firmware)
+
 
 # I want to flash my printer back to Creality stock - how do I do that?
 
