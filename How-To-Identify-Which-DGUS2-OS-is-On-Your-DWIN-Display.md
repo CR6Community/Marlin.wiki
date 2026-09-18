@@ -29,7 +29,6 @@ Here is an example of a replacement display which arrived from an online vendor,
 <img src="https://user-images.githubusercontent.com/36551518/229612057-d7a48e1f-7fd4-4a66-9c2b-45bb6e7400aa.png" width="300">
       
 **NOTE:** DGUS2 v1.4 happens to be the version of DGUS that was installed on the Kickstarter printers.  It is quite out of date, now, but Creality still post it with the 17 May 2020 (Kickstarter) firmware on [the Creality Google Drive.](https://drive.google.com/drive/folders/10-Np-x-ZU_1rkUA9M2IH99KnLTq3AZGd).  
-It is also available in the September 2020 v1.0.2 firmware downloadable from [https://forums.creality3dofficial.com/download/cr-series/cr-6-se/](https://forums.creality3dofficial.com/download/cr-series/cr-6-se/)  
   
 If this is what you have on your display, you should take this opportunity to update it, as detailed below.
 
