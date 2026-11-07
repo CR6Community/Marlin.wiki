@@ -8,7 +8,7 @@ The published goal of the CF project has always been to clean up the CR6 source 
 
 Once the Community Firmware was stable - at version 6.1 - it was passed on to the Marlin team to perform that merge. 
 
-It has taken a little longer than we expected, but in November 2026, Thinkyhead has reactivated this PR and has overhauled the code to integrate the CF6.1 Refactored Display Firmware with Marlin 2.1.x-bugfix.
+November 2026, Thinkyhead reactivated this PR and has overhauled the code to integrate the CF6.1 Refactored Display Firmware with Marlin 2.1.x-bugfix.
 
 That code is now ready for this Community to "kick the tires."
 
@@ -18,6 +18,12 @@ https://github.com/MarlinFirmware/Marlin/pull/19958
 Please direct all questions and suggestions about that PR to the upstream Marlin team through comments on that PR.
 
 
+Thinkersbluff has also forked the code from that PR and has captured his own issues and ideas on that GitHub fork, at:
+https://github.com/Thinkersbluff/Marlin-bugfix-2.1.x_For_CR6.
+
+Although the goal with the initial integration is to NOT require any changes to the CF6.1 DWIN_SET, it is also possible that the Community may want to request changes in future.  To that end, Thinkersbluff has also forked the CR6 Community Display Firmware, here: https://github.com/Thinkersbluff/CR-6-touchscreen_TB_2.1.x.   
+
+CR6 Community members are welcome to initiate discussions and raise issues on that fork, if you wish to influence his thinking or to campaign for changes.
 
 ***
 
