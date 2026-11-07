@@ -2,22 +2,22 @@
 
 ## Are there any plans to update the CF beyond version 6.1?
 
-Yes and No.
+Yes!!
 
 The published goal of the CF project has always been to clean up the CR6 source code, so that it can be merged back into the upstream Marlin master branch. 
 
 Once the Community Firmware was stable - at version 6.1 - it was passed on to the Marlin team to perform that merge. 
 
-The CF development team has requested that merge and we do see occasional GitHub reports confirming that Thinkyhead himself continues to commit changes to effect that merge.  Please note, however, that the CF Devs control neither the priority, the timing nor the direction of that merge activity.
+It has taken a little longer than we expected, but in November 2026, Thinkyhead has reactivated this PR and has overhauled the code to integrate the CF6.1 Refactored Display Firmware with Marlin 2.1.x-bugfix.
 
-Here is where you can track that PR and you can register for messages tracking progress:
+That code is now ready for this Community to "kick the tires."
+
+Here is where you can access that code, research the changes, and download pre-compiled bin files to test:
 https://github.com/MarlinFirmware/Marlin/pull/19958
 
-Please direct all questions and suggestions about that PR to the upstream Marlin team.
+Please direct all questions and suggestions about that PR to the upstream Marlin team through comments on that PR.
 
-Once that merge is released, you will be able to compile the latest version of Marlin for the CR-6.  There will likely, at that point, also be a new Marlin UI for the CR6  
 
-The future of the CF project at that point is TBD.
 
 ***
 
