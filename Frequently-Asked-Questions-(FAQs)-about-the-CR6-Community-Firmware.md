@@ -8,14 +8,14 @@ The published goal of the CF project has always been to clean up the CR6 source 
 
 Once the Community Firmware was stable - at version 6.1 - it was passed on to the Marlin team to perform that merge. 
 
-November 2026, Thinkyhead reactivated this PR and has overhauled the code to integrate the CF6.1 Refactored Display Firmware with Marlin 2.1.x-bugfix.
+November 2026, Thinkyhead reactivated the PR and overhauled the code to integrate the CF6.1 Refactored Display Firmware with Marlin 2.1.x-bugfix.
 
-That code is now ready for this Community to "kick the tires."
+That code is now merged into Marlin 2.1.x-bugfix and is ready for this Community to "kick the tires."
 
 Here is where you can access that code, research the changes, and download pre-compiled bin files to test:
 https://github.com/MarlinFirmware/Marlin/pull/19958
 
-Please direct all questions and suggestions about that PR to the upstream Marlin team through comments on that PR.
+Please direct all questions and suggestions about that PR to the upstream Marlin team through [Issues](https://github.com/MarlinFirmware/Marlin/issues) on the Marlin site.
 
 
 Thinkersbluff has also forked the code from that PR and has captured his own issues and ideas on that GitHub fork, at:
